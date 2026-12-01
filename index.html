@@ -130,7 +130,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="styles.css?v=20261201" />
 <link rel="alternate" hreflang="en" href="https://pointcalc.in/">
 <link rel="alternate" hreflang="ar" href="https://pointcalc.in/ar/">
 <link rel="alternate" hreflang="tr" href="https://pointcalc.in/tr/">
@@ -143,98 +143,110 @@
 <nav class="nav" id="nav">
   <div class="wrap nav-inner">
     <a class="brand" lang="en" href="#top"><img src="https://pointcalc.in/icon.png" alt="PointCalc" />PointCalc</a>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
       <a href="#how">How it works</a><a href="features/index.html">Features</a><a href="#studio">Studio</a><a href="designs/index.html">Designs</a><a href="guide/index.html">Guide</a><a href="#pricing">Pricing</a><a href="faq/index.html">FAQ</a>
+    <span class="nav-space" aria-hidden="true"></span>
     <a class="btn btn-acid nav-cta" href="#download">Download</a>
+    <div class="nav-foot">
+      <div class="nav-langs" role="group" aria-label="Language"><a class="on" href="index.html" lang="en" hreflang="en">English</a><a href="ar/index.html" lang="ar" hreflang="ar" dir="rtl">العربية</a><a href="tr/index.html" lang="tr" hreflang="tr">Türkçe</a></div>
+      <button class="theme-btn theme-row" type="button" aria-label="Switch between dark and light theme"><span class="tr-d">Dark</span><span class="tr-l">Light</span></button>
+    </div>
     </div>
     <div class="lang" id="langSwitch">
         <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg><span>EN</span><svg class="lang-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="lang-menu" role="menu"><a class="ln on" href="index.html" lang="en" hreflang="en"><span class="ln-native">English</span><span class="ln-code">EN</span></a><a class="ln" href="ar/index.html" lang="ar" hreflang="ar" dir="rtl"><span class="ln-native">العربية</span><span class="ln-code">AR</span></a><a class="ln" href="tr/index.html" lang="tr" hreflang="tr"><span class="ln-native">Türkçe</span><span class="ln-code">TR</span></a></div>
       </div>
     <button class="theme-btn" id="themeBtn" aria-label="Toggle light/dark theme"><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button>
-    <button class="nav-burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="btn btn-acid nav-get" href="#download" data-store>Download</a>
+    <button class="nav-burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span class="nb-open">Menu</span><span class="nb-close" aria-hidden="true">Close</span></button>
   </div>
 </nav>
 <span id="pc-main" tabindex="-1"></span>
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <h1 class="reveal">Drop screens.<br />Get the<br /><span class="em">whole kit.</span></h1>
-      <p class="hero-sub reveal">The AI tournament toolkit for BGMI, PUBG Mobile &amp; Free Fire organizers. Upload your lobby and result screens. PointCalc reads the placements and kills, then builds the points table, warhead, top fraggers, slot list, posters and certificates for you.</p>
-      <div class="hero-actions reveal">
-        <div class="store-badges">
-          <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1752019200" alt="Download on the App Store" /></a>
-          <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" /></a>
-        </div>
-      </div>
-      <div class="hero-stats reveal">
-        <div class="st"><b>4.9<span class="star">★</span></b><span>App Store</span></div>
-        <div class="st"><b>4.8<span class="star">★</span></b><span>Google Play</span></div>
-        <div class="st"><b>150K+</b><span>Downloads</span></div>
-        <div class="st"><b>600+</b><span>Reviews</span></div>
-      </div>
+  <div class="hero-light" aria-hidden="true"></div>
+  <div class="wrap hero-row hero-top">
+    <p class="hero-spec">AI points table (PT) maker for BGMI, PUBG Mobile and Free Fire organisers</p>
+    <dl class="hero-score" aria-label="Store ratings and downloads">
+      <div><dt>App Store</dt><dd>4.9</dd></div>
+      <div><dt>Google Play</dt><dd>4.8</dd></div>
+      <div><dt>Downloads</dt><dd>150K+</dd></div>
+    </dl>
+  </div>
+  <div class="hero-stage">
+    <h1 class="hero-word"><span lang="en">PointCalc</span><span class="sr-only">: AI point table maker for BGMI, PUBG Mobile and Free Fire</span></h1>
+    <div class="hero-deck" id="heroDeck" role="group" aria-label="The Blue Rock design set">
+      <button class="deck-card" type="button" data-pos="left"><img src="designs/templates/premium/warheads/warhead_snax_blue_rock_may.webp" width="960" height="1200" alt="Warhead design from the Blue Rock set" /></button>
+      <button class="deck-card" type="button" data-pos="right"><img src="designs/templates/premium/fraggers/fraggers_snax_blue_rock_may.webp" width="960" height="1200" alt="Top fraggers design from the Blue Rock set" /></button>
+      <button class="deck-card" type="button" data-pos="front" aria-current="true"><img fetchpriority="high" src="designs/templates/premium/tables/table_snax_blue_rock_may.webp" width="960" height="1200" alt="Points table design from the Blue Rock set" /></button>
     </div>
-
-    <div class="hero-visual">
-      <figure class="shot s1"><img src="img/home/in-game-1.webp" alt="A BGMI / PUBG Mobile result screen" /><figcaption>BGMI / PUBG</figcaption></figure>
-      <figure class="shot s2"><img src="img/home/in-game-2.webp" alt="A Free Fire result screen" /><figcaption>Free Fire</figcaption></figure>
-      <p class="hv-cap c1">Your screenshots</p>
-      <div class="poster p1"><img src="img/home/warhead-snax-blue-rock-may.webp" alt="Warhead design" /></div>
-      <div class="poster p2"><img fetchpriority="high" src="img/home/table-snax-blue-rock-may.webp" alt="Points table design" /></div>
-      <div class="poster p3"><img src="img/home/fraggers-snax-blue-rock-may.webp" alt="Top fraggers design" /></div>
-      <p class="hv-cap c2">What PointCalc makes from them</p>
+  </div>
+  <div class="wrap hero-row hero-bottom">
+    <p class="hero-spec">Points table, warhead, fraggers and posters, all from your screenshots</p>
+    <div class="dock" role="group" aria-label="Get PointCalc">
+      <img class="dock-icon" src="icon.png" width="40" height="40" alt="" />
+      <p class="dock-item"><b>PointCalc</b><span>iPhone and Android</span></p>
+      <p class="dock-item"><b>Free</b><span>Try the AI free for 3 days</span></p>
+      <a class="btn btn-acid dock-cta" id="dockCta" href="#download">Download</a>
     </div>
+    <p class="hero-spec end">Made in Kerala by xbeastop, since September 2021</p>
   </div>
 </section>
 
 <!-- ============ HOW IT WORKS ============ -->
 <section class="pad" id="how">
   <div class="wrap">
-    <div class="section-head reveal">
-      <h2>Three taps to a published kit</h2>
-      <p>You don't need a spreadsheet or Photoshop, and you don't copy numbers off screenshots. Upload the screens and PointCalc makes the graphics.</p>
+    <div class="section-head">
+      <h2>Post the points table before the next lobby</h2>
+      <p>Upload the lobby and result screenshots, and PointCalc does the math and the graphics.</p>
     </div>
-    <ol class="how-flow reveal">
+    <ol class="how-flow">
       <li class="hf-step hf-1">
         <figure class="hf-shot"><img decoding="async" src="img/home/tutorial-62-ai-initial.webp" width="588" height="1280" loading="lazy" alt="Upload your screenshots" /></figure>
         <div class="hf-text">
-          <span class="hf-num" aria-hidden="true">1</span>
           <h3>Upload your screens</h3>
-          <p>Add your lobby and result screenshots from BGMI, PUBG Mobile or Free Fire. That's all PointCalc needs.</p>
+          <p>Lobby and result screens from BGMI, PUBG Mobile or Free Fire.</p>
         </div>
       </li>
       <li class="hf-step hf-2">
         <figure class="hf-shot"><img decoding="async" src="img/home/tutorial-51.webp" width="1206" height="2622" loading="lazy" alt="Let PointCalc read them" /></figure>
         <div class="hf-text">
-          <span class="hf-num" aria-hidden="true">2</span>
-          <h3>AI extracts the data</h3>
-          <p>PointCalc reads placements and kills straight off the screens and works out the points table, warhead and top fraggers. You can edit any value.</p>
+          <h3>PointCalc reads them</h3>
+          <p>It reads every placement and kill, and you can change any number.</p>
         </div>
       </li>
       <li class="hf-step hf-3">
         <figure class="hf-shot"><img decoding="async" src="img/home/tutorial-27.webp" width="1206" height="2622" loading="lazy" alt="Points table" /></figure>
         <div class="hf-text">
-          <span class="hf-num" aria-hidden="true">3</span>
-          <h3>Publish the design</h3>
-          <p>Pick a template, add your branding and export. Points table, warhead, top fraggers, slot list, team posters and certificates are all built in.</p>
+          <h3>Post the graphics</h3>
+          <p>Pick a design, add your logo and post it.</p>
         </div>
       </li>
     </ol>
-    <p class="how-more reveal">Want the full walkthrough? <a href="guide/index.html">Read the guide</a></p>
+    <div class="ai-check">
+      <div class="ai-check-copy">
+        <h3>What if the AI gets a team wrong?</h3>
+        <p>It tells you. Anything it can&#39;t match gets flagged, so you fix it before the teams see the table.</p>
+      </div>
+      <ul class="ai-check-list">
+        <li><img decoding="async" loading="lazy" src="img/home/ai-no-team.webp" width="720" height="478" alt="A result screenshot flagged No team found, tap to update" /><p><b>No team found.</b> Pick the right team from the open slots.</p></li>
+        <li><img decoding="async" loading="lazy" src="img/home/ai-fix-kills.webp" width="720" height="442" alt="A team&#39;s players with their finishes and a box to correct the kill count" /><p><b>Kills look off.</b> Check the screenshot and correct the count.</p></li>
+        <li><img decoding="async" loading="lazy" src="img/home/ai-missing-team.webp" width="720" height="478" alt="A slot flagged Missing team, tap to add team for slot 25" /><p><b>Missing team.</b> Add it, and the slot number is already filled in.</p></li>
+      </ul>
+    </div>
+    <p class="how-more">Want the full walkthrough? <a href="guide/index.html">Read the guide</a></p>
   </div>
 </section>
 
 <!-- ============ DESIGNS / TEMPLATE VAULT ============ -->
 <section class="pad vault" id="designs">
   <div class="wrap">
-    <div class="section-head center reveal" style="margin-bottom:0;">
+    <div class="section-head center" style="margin-bottom:0;">
       <h2 class="sr-only">190+ templates to start from</h2>
     </div>
   </div>
-  <div class="vault-big reveal" aria-hidden="true"><span class="fill">190+</span> designs</div>
+  <div class="vault-big" aria-hidden="true"><span class="fill">190+</span> designs</div>
   <div class="vault-rows">
     <div class="vault-mqrow">
       <div class="vault-track">
@@ -257,44 +269,44 @@
       </div>
     </div>
   </div>
-  <div class="designs-more reveal">
-    <a class="btn btn-acid" href="designs/index.html">Browse all 190+ templates</a>
-    <p class="vault-note">Some packs are free. New premium designs come out every month.</p>
+  <div class="designs-more">
+    <a class="btn btn-acid" href="designs/index.html">See all 190+ designs</a>
+    <p class="vault-note">47 are free, and new premium sets come out every month.</p>
   </div>
 </section>
 
 <!-- ============ FEATURES ============ -->
 <section class="pad" id="features">
   <div class="wrap">
-    <div class="kit-top reveal">
+    <div class="kit-top">
       <div class="section-head">
-        <h2>What PointCalc makes for you</h2>
-        <p>The graphics for a scrim, league or championship, all from one app.</p>
+        <h2>Every graphic a match day needs</h2>
+        <p>From the slot list before the lobby to certificates after the final.</p>
       </div>
       <div class="kit-source">
         <div class="ks-shots"><img decoding="async" src="img/home/in-game-1.webp" alt="In-game lobby screen" loading="lazy" /><img decoding="async" src="img/home/in-game-2.webp" alt="In-game result screen" loading="lazy" /></div>
         <div>
-          <h3>AI screenshot extraction</h3>
-          <p>Upload BGMI, PUBG Mobile or Free Fire lobby and result screens. PointCalc reads the placements and kills, and the points table, warhead, top fraggers, slot list, posters and certificates all come from those same uploads.</p>
+          <h3>One upload fills them all</h3>
+          <p>Every design below fills in from the same lobby and result screenshots.</p>
         </div>
       </div>
     </div>
     <div class="kit-shelf">
       <figure class="ki ki-2">
         <div class="ki-art"><img decoding="async" src="img/home/slotlist-jordan-november.webp" alt="Slot list design" loading="lazy" /><img decoding="async" src="img/home/poster-jordan-november.webp" alt="Team poster design" loading="lazy" /></div>
-        <figcaption><span class="ki-when">Before the lobby</span><h3>Slot list &amp; team posters</h3><p>Add your teams, players and logos once. PointCalc turns them into a slot list and a poster for every squad.</p></figcaption>
+        <figcaption><h3>Slot list &amp; team posters</h3><p>Add teams once and get a slot list and a poster for every squad.</p></figcaption>
       </figure>
       <figure class="ki ki-big">
         <div class="ki-art"><img decoding="async" src="img/home/table-blaze-feb-2026.webp" alt="A points table made in PointCalc" loading="lazy" /></div>
-        <figcaption><span class="ki-when">After every match</span><h3>Daily points tables</h3><p>Post fresh standings after every match. The points table and warhead keep the same look all season.</p></figcaption>
+        <figcaption><h3>Daily points tables</h3><p>Fresh standings after every match, in one look all season.</p></figcaption>
       </figure>
       <figure class="ki ki-2">
         <div class="ki-art"><img decoding="async" src="img/home/warhead-snax-ff-jan-2026.webp" alt="Warhead design" loading="lazy" /><img decoding="async" src="img/home/fraggers-snax-ff-jan-2026.webp" alt="Top fraggers design" loading="lazy" /></div>
-        <figcaption><span class="ki-when ki-same" aria-hidden="true">&#8203;</span><h3>Top fraggers &amp; warhead</h3><p>Ranked from your match data, so the MVP of every lobby gets a stat card in your colors.</p></figcaption>
+        <figcaption><h3>Top fraggers &amp; warhead</h3><p>The MVP of every lobby gets a stat card in your colours.</p></figcaption>
       </figure>
       <figure class="ki">
         <div class="ki-art"><img decoding="async" src="img/home/certificate-snax-october.webp" alt="Winner certificate design" loading="lazy" /></div>
-        <figcaption><span class="ki-when">Final day</span><h3>Winner certificates</h3><p>Free and premium certificate templates, filled in with each winner&#39;s placement, kills and points.</p></figcaption>
+        <figcaption><h3>Winner certificates</h3><p>Filled in with each winner&#39;s placement, kills and points.</p></figcaption>
       </figure>
     </div>
   </div>
@@ -303,16 +315,16 @@
 <!-- ============ FOUNDER ============ -->
 <section class="founder pad" id="founder">
   <div class="wrap founder-grid">
-    <div class="founder-img reveal">
+    <div class="founder-img">
       <img decoding="async" loading="lazy" src="img/home/profile.webp" alt="Amal Manoj (xbeastop), founder of PointCalc" />
     </div>
-    <div class="reveal">
-      <h2>Meet xbeastop</h2>
+    <div>
+      <h2>Built in Kerala by xbeastop</h2>
       <p class="lead">Built by one developer who used to run PUBG scrims.</p>
-      <p>I started PointCalc in September 2021. I was a PUBG player running scrims with friends, and the worst part of tournament day came after the matches: hours of working out points by hand, then more hours in Photoshop making the result graphics.</p>
+      <p>In 2021 I was running PUBG scrims and losing hours after every match to points and Photoshop, so I built an app to do it.</p>
       <div class="more" id="founderMore">
-        <p>I was a BCA student who only knew C at the time. I watched a 14-hour Android tutorial, started building the day after, and had a working prototype inside a week. Then I had a better idea: instead of building something separate for each org, make one app that any organizer can set up their own way.</p>
-        <p>These days I'm an Android developer at Wrench Solutions in Kochi by day, and PointCalc is still my side project. It now has AI screenshot extraction, an iOS build, team registration links and PointCalc Studio for the designers in the community.</p>
+        <p>I was a BCA student who only knew C. After one 14-hour Android tutorial I had a prototype within a week, and then decided to make one app any organiser could set up their own way.</p>
+        <p>Today I&#39;m an Android developer at Wrench Solutions in Kochi, and PointCalc is still my side project.</p>
       </div>
       <button class="toggle" id="founderToggle">Read more</button>
       <div class="socials">
@@ -326,25 +338,24 @@
 <!-- ============ TEAM REGISTRATION ============ -->
 <section class="pad" id="registration">
   <div class="wrap">
-    <div class="section-head reveal">
+    <div class="section-head">
       <h2>Teams sign up<br />from one link.</h2>
-      <p>Share one link, and captains fill in their team and players from their browser, so you stop copying names out of WhatsApp. You check each team and approve it in the app.</p>
+      <p>No more copying team names out of WhatsApp. Captains fill in a form, and you approve them in the app.</p>
     </div>
     <ol class="reg-flow">
-      <li class="reveal"><img decoding="async" class="reg-shot" src="img/home/registration-setup.webp" alt="The Open registration screen in PointCalc" width="720" height="1360" loading="lazy" /><h3>Share your link</h3><p>Pick Open registration when you create a tournament, add your WhatsApp number and match time, and publish.</p></li>
-      <li class="reveal"><img decoding="async" class="reg-shot" src="img/home/registration-captain-page.webp" alt="The sign-up page a captain sees in the browser" width="720" height="1360" loading="lazy" /><h3>Captains sign up</h3><p>They open the link in any browser. They don't need the app or an account.</p></li>
-      <li class="reveal"><img decoding="async" class="reg-shot" src="img/home/registration-pending.webp" alt="Pending teams waiting for approval in PointCalc" width="720" height="1360" loading="lazy" /><h3>You approve</h3><p>You get an alert for each new team. Check their proof, then approve, or reject with a reason they can fix.</p></li>
-      <li class="reveal"><img decoding="async" class="reg-shot" src="img/home/registration-message.webp" alt="Groups with a message ready for every captain" width="720" height="1360" loading="lazy" /><h3>Make groups</h3><p>Approved teams fill the slots in order. Split them into groups, and each group becomes a tournament ready for points.</p></li>
+      <li><img decoding="async" class="reg-shot" src="img/home/registration-setup.webp" alt="The Open registration screen in PointCalc" width="720" height="1360" loading="lazy" /><h3>Share your link</h3><p>Turn on Open registration and share the link in your groups.</p></li>
+      <li><img decoding="async" class="reg-shot" src="img/home/registration-captain-page.webp" alt="The sign-up page a captain sees in the browser" width="720" height="1360" loading="lazy" /><h3>Captains sign up</h3><p>They sign up in any browser, with no app or account.</p></li>
+      <li><img decoding="async" class="reg-shot" src="img/home/registration-pending.webp" alt="Pending teams waiting for approval in PointCalc" width="720" height="1360" loading="lazy" /><h3>You approve</h3><p>Check each team&#39;s proof, then approve or reject it.</p></li>
+      <li><img decoding="async" class="reg-shot" src="img/home/registration-message.webp" alt="Groups with a message ready for every captain" width="720" height="1360" loading="lazy" /><h3>Make groups</h3><p>Split approved teams into groups, each one ready for points.</p></li>
     </ol>
-    <div class="reg-extra reveal">
+    <div class="reg-extra">
       <div>
         <h3>Also included</h3>
         <ul>
-          <li><span class="ck" aria-hidden="true"></span>Entry tasks, like a follow on Instagram, an in-game ID or a payment screenshot</li>
-          <li><span class="ck" aria-hidden="true"></span>Drag teams between slots, or add a team yourself</li>
-          <li><span class="ck" aria-hidden="true"></span>Message every captain on WhatsApp with their slot already filled in</li>
-          <li><span class="ck" aria-hidden="true"></span>Your logo, prize pool, rules and colors on the page</li>
-          <li><span class="ck" aria-hidden="true"></span>Pause sign-ups, post an update or export the team list</li>
+          <li><span class="ck" aria-hidden="true"></span>Entry tasks, like an Instagram follow or a payment screenshot</li>
+          <li><span class="ck" aria-hidden="true"></span>Drag teams between slots</li>
+          <li><span class="ck" aria-hidden="true"></span>Send every captain their slot on WhatsApp</li>
+          <li><span class="ck" aria-hidden="true"></span>Your logo, prize pool and rules on the page</li>
         </ul>
       </div>
       <div class="reg-actions">
@@ -352,30 +363,30 @@
         <a class="btn btn-ghost" href="guide/index.html#chap-9">Read the guide</a>
       </div>
     </div>
-    <p class="reg-plan reveal">Registration comes with Premium for up to 50 teams per event. The Organiser Pack, Premium + AI and AI Team raise that to 1000 teams and add team logos and screenshot proof.</p>
+    <p class="reg-plan">Up to 50 teams per event on Premium, and up to 1000 on the bigger plans.</p>
   </div>
 </section>
 
 <!-- ============ POINTCALC STUDIO ============ -->
 <section class="pad studio" id="studio">
   <div class="wrap">
-    <div class="studio-head reveal">
+    <div class="studio-head">
       <div class="section-head">
         <div class="studio-lockup"><img decoding="async" loading="lazy" src="img/home/studio-icon.webp" alt="" width="52" height="52" /><span>PointCalc Studio</span></div>
         <h2>Your own design,<br />on every result.</h2>
-        <p>You already have a look for your org. Studio puts the table, names and logos on your own artwork, and every result your admins post comes out in that design.</p>
+        <p>Turn your org&#39;s own artwork into a design your whole admin team can post results with.</p>
       </div>
       <div class="studio-get">
         <div class="store-badges">
-            <a href="https://apps.apple.com/in/app/pointcalc-studio/id6808275729"><img decoding="async" loading="lazy" src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1757030400" alt="Download PointCalc Studio on the App Store" /></a>
-            <a href="https://play.google.com/store/apps/details?id=com.pointcalc.studio"><img decoding="async" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get PointCalc Studio on Google Play" /></a>
+            <a href="https://apps.apple.com/in/app/pointcalc-studio/id6808275729"><img decoding="async" loading="lazy" src="img/badges/app-store.svg" width="120" height="40" alt="Download PointCalc Studio on the App Store" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pointcalc.studio"><img decoding="async" loading="lazy" src="img/badges/google-play.svg" width="180" height="53" alt="Get PointCalc Studio on Google Play" /></a>
           </div>
         <p class="studio-note">Free to download. You pay when you publish a design.</p>
       </div>
     </div>
     <div class="studio-flow">
       <div class="sf-side sf-studio">
-        <p class="sf-where">In Studio</p>
+        <h3 class="sf-where">In PointCalc Studio</h3>
         <div class="sf-body">
           <div class="sf-compare">
             <img decoding="async" class="sf-a" src="img/home/studio-editor-before.webp" alt="A Free Fire poster just opened in PointCalc Studio, with the team slots not yet placed" width="640" height="1300" loading="lazy" />
@@ -386,27 +397,27 @@
             <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the poster before and after Detect layout" />
           </div>
           <ol class="sf-steps">
-            <li><b>Open your artwork</b><span>Start from your own poster or background, as a JPG, PNG or WebP.</span></li>
-            <li><b>Tap Detect layout</b><span>Studio finds the table rows or logo boxes on your image and puts everything in place. Drag anything you want to move.</span></li>
+            <li><b>Open your artwork</b><span>Your own poster or background, as JPG, PNG or WebP.</span></li>
+            <li><b>Tap Detect layout</b><span>Studio finds the rows and logo boxes and puts everything in place.</span></li>
           </ol>
         </div>
       </div>
       <div class="sf-side sf-app">
-        <p class="sf-where">In PointCalc</p>
+        <h3 class="sf-where">Then in PointCalc</h3>
         <figure class="sf-result"><img decoding="async" src="img/home/poster-blaze-feb-2026.webp" alt="The same artwork as a finished team poster in PointCalc" width="960" height="1200" loading="lazy" /></figure>
         <ol class="sf-steps">
-          <li><b>Share the link</b><span>Your admins open it in PointCalc once. From then on, the design is in their app.</span></li>
+          <li><b>Share the link</b><span>Admins open it once, and the design stays in their app.</span></li>
         </ol>
       </div>
     </div>
     <div class="studio-more">
       <ul class="studio-details">
-        <li class="reveal"><b>All six designs</b>Points table, warhead, fraggers, slot list, team poster and certificate.</li>
-        <li class="reveal"><b>Your fonts and colors</b>About 25 fonts are built in, or add your own TTF or OTF. Pick colors straight from your image.</li>
-        <li class="reveal"><b>Check before you publish</b>Preview with sample data or one of your own tournaments.</li>
-        <li class="reveal"><b>Same link after edits</b>Fix a mistake later. People who imported it get the update when they open the link again.</li>
+        <li><b>All six designs</b>Table, warhead, fraggers, slot list, poster and certificate.</li>
+        <li><b>Your fonts and colours</b>About 25 built in, or add your own. Pick colours from your image.</li>
+        <li><b>Check before you publish</b>Preview with sample data or one of your tournaments.</li>
+        <li><b>Same link after edits</b>Fix it later, and people get the update when they reopen the link.</li>
       </ul>
-      <div class="studio-prices reveal">
+      <div class="studio-prices">
         <h3>What it costs</h3>
         <dl>
           <div><dt>One design</dt><dd>₹79</dd></div>
@@ -415,7 +426,7 @@
           <div><dt>Your own font, per design</dt><dd dir="ltr">+₹20</dd></div>
           <div><dt>Studio Pro<small>As many designs as you like</small></dt><dd>₹499 a month</dd></div>
         </dl>
-        <p>If you buy a design, its link never stops working. Links you make on Studio Pro stop working when the plan ends. These are Google Play prices.</p>
+        <p>Links for designs you buy never expire. Studio Pro links stop when the plan ends. Prices are from Google Play.</p>
       </div>
     </div>
   </div>
@@ -425,9 +436,9 @@
 <!-- ============ PRICING ============ -->
 <section class="pad" id="pricing">
   <div class="wrap">
-    <div class="section-head center reveal">
-      <h2>Start free. Pay when you need more.</h2>
-      <p>PointCalc is free to use. Upgrade for premium designs, bigger sign-ups, or AI that reads your screenshots.</p>
+    <div class="section-head center">
+      <h2>Start free, and pay only for what you add</h2>
+      <p>Upgrade for premium designs, bigger sign-ups, or AI that reads your screenshots.</p>
       <div class="price-toggle" id="priceToggle">
         <button data-i="0">Weekly</button>
         <button data-i="1" class="on">Monthly</button>
@@ -438,82 +449,75 @@
     <div class="ladder">
       <div class="rung">
         <div class="r-name"><span class="pname">Free</span></div>
-        <p class="r-free">Free to download. The core features work without a subscription, and some design packs are free.</p>
+        <p class="r-free">Manual entry, the core features and the free designs.</p>
         <div class="r-price"><div class="pprice">₹0</div></div>
         <a class="btn btn-ghost" href="#download">Download</a>
       </div>
       <div class="rung">
-        <div class="r-name"><span class="pname">Premium</span></div>
+        <div class="r-name"><span class="pname">Premium</span><span class="r-for">Weekly scrims you enter by hand</span></div>
         <ul>
-          <li><span class="ck" aria-hidden="true"></span>Unlimited points tables, warheads and posters</li>
-          <li><span class="ck" aria-hidden="true"></span>Premium design templates</li>
-          <li><span class="ck" aria-hidden="true"></span>Slot list, top fraggers and certificates</li>
-          <li><span class="ck" aria-hidden="true"></span>Team registration for up to 50 teams per event</li>
+          <li><span class="ck" aria-hidden="true"></span>Unlimited tables, warheads and posters</li>
+          <li><span class="ck" aria-hidden="true"></span>All premium designs</li>
+          <li><span class="ck" aria-hidden="true"></span>Slot list, fraggers and certificates</li>
+          <li><span class="ck" aria-hidden="true"></span>Sign-ups for up to 50 teams</li>
           <li><span class="ck" aria-hidden="true"></span>No ads</li>
         </ul>
         <div class="r-price"><div class="pprice"><span data-price="premium">₹69</span> <span class="per" data-per="">/month</span></div></div>
         <a class="btn btn-ghost" href="#download">Get Premium</a>
       </div>
       <div class="rung">
-        <div class="r-name"><span class="pname">Organiser Pack</span></div>
+        <div class="r-name"><span class="pname">Organiser Pack</span><span class="r-for">Open tournaments with more than 50 teams</span></div>
         <ul>
           <li><span class="ck" aria-hidden="true"></span>Everything in Premium</li>
           <li><span class="ck" aria-hidden="true"></span>Up to 1000 teams per event</li>
-          <li><span class="ck" aria-hidden="true"></span>Team logos on the sign-up form</li>
-          <li><span class="ck" aria-hidden="true"></span>Screenshot proof for entry tasks</li>
+          <li><span class="ck" aria-hidden="true"></span>Team logos and screenshot proof</li>
         </ul>
         <div class="r-price"><div class="pprice"><span data-price="org">₹200</span> <span class="per" data-per="">/month</span></div></div>
         <a class="btn btn-ghost" href="#download">Get Organiser Pack</a>
       </div>
       <div class="rung feature">
-        <div class="r-name"><span class="pname">Premium + AI</span><span class="ribbon">Our pick</span></div>
+        <div class="r-name"><span class="pname">Premium + AI</span><span class="r-for">When you want the AI to read your screenshots</span><span class="pick">Our pick</span></div>
         <ul>
           <li><span class="ck" aria-hidden="true"></span>Everything in Organiser Pack</li>
-          <li><span class="ck" aria-hidden="true"></span><span><b>AI reads your screenshots</b> from BGMI, PUBG Mobile and Free Fire</span></li>
-          <li><span class="ck" aria-hidden="true"></span>Points table, warhead and top fraggers fill in on their own</li>
+          <li><span class="ck" aria-hidden="true"></span><span><b>AI reads your screenshots</b></span></li>
+          <li><span class="ck" aria-hidden="true"></span>Tables, warhead and fraggers fill in on their own</li>
           <li><span class="ck" aria-hidden="true"></span>Upload a whole match at once</li>
-          <li><span class="ck" aria-hidden="true"></span>First access to new AI features</li>
         </ul>
         <div class="r-price"><div class="pprice"><span data-price="ai">₹350</span> <span class="per" data-per="">/month</span></div></div>
         <a class="btn btn-acid" href="#download">Get Premium + AI</a>
       </div>
       <div class="rung">
-        <div class="r-name"><span class="pname">AI Team</span></div>
+        <div class="r-name"><span class="pname">AI Team</span><span class="r-for">An admin team on up to 5 phones</span></div>
         <ul>
           <li><span class="ck" aria-hidden="true"></span>Everything in Premium + AI</li>
-          <li><span class="ck" aria-hidden="true"></span>One account on up to 5 devices</li>
-          <li><span class="ck" aria-hidden="true"></span>Your whole admin team calculates with AI</li>
+          <li><span class="ck" aria-hidden="true"></span>One account on up to 5 phones</li>
         </ul>
         <div class="r-price"><div class="pprice"><span data-price="team">₹500</span> <span class="per" data-per="">/month</span></div><p class="pshare"><span data-price="each">₹100</span> each when 5 people share it</p></div>
         <a class="btn btn-ghost" href="#download">Get AI Team</a>
       </div>
     </div>
-    <p class="price-note">New users get a 3-day free trial on monthly and longer plans. Prices are in INR, and the store converts them at checkout.</p>
+    <p class="price-note">New users get 3 days free on monthly and longer plans. Prices are in INR, converted by the store at checkout.</p>
   </div>
 </section>
 
 <!-- ============ TESTIMONIALS ============ -->
 <section class="pad" id="reviews">
   <div class="wrap">
-    <div class="section-head reveal">
-      <h2>Reviews from organizers</h2>
-      <p>From Google Play and the App Store.</p>
+    <div class="section-head">
+      <h2>What organisers wrote on Google Play</h2>
     </div>
     <div class="quotes">
-      <div class="quote q1 reveal">
-        <span class="stars">★★★★★</span>
+      <div class="quote q1">
         <p>“Absolutely one of the best apps I've used. The UI is clean, smooth, and very professional. Customer support is fast, helpful and truly world-class.”</p>
-        <div class="who"><span class="av">B</span><div><b>Babul Behera</b><span>Google Play review</span></div></div>
+        <div class="who"><span class="av">B</span><div><b>Babul Behera</b><span>5 stars on Google Play</span></div></div>
       </div>
-      <div class="quote q2 reveal">
-        <span class="stars">★★★★★</span>
+      <div class="quote q2">
         <p>“User friendly and also the best support for importing designs. Everything I need to run my scrims is in one place — saves me hours after every match day.”</p>
-        <div class="who"><span class="av">S</span><div><b>Sakeena Basheer</b><span>Google Play review</span></div></div>
+        <div class="who"><span class="av">S</span><div><b>Sakeena Basheer</b><span>5 stars on Google Play</span></div></div>
       </div>
-      <div class="quote q3 reveal">
-        <span class="stars">★★★★★</span>
+      <div class="quote q3">
         <p>“Very useful app for tournament or scrims conducting teams. Quick to learn, results look professional. Highly recommended for any community running events.”</p>
-        <div class="who"><span class="av">A</span><div><b>Adhi (Gamer FF)</b><span>Google Play review</span></div></div>
+        <div class="who"><span class="av">A</span><div><b>Adhi (Gamer FF)</b><span>5 stars on Google Play</span></div></div>
       </div>
     </div>
   </div>
@@ -523,37 +527,49 @@
 <!-- ============ FAQ ============ -->
 <section class="pad" id="faq">
   <div class="wrap">
-    <div class="section-head center reveal">
-      <h2>Common questions</h2>
+    <div class="section-head center">
+      <h2>Questions before you download</h2>
     </div>
     <div class="faq-list" id="faqList">
       <div class="faq-item open">
         <button class="faq-q">What games does PointCalc support?<span class="ic">+</span></button>
-        <div class="faq-a"><p>PointCalc supports BGMI, PUBG Mobile and Free Fire. Upload lobby and result screens, and PointCalc builds the points table, warhead, top fraggers, slot list, team posters and certificates from them.</p></div>
+        <div class="faq-a"><p>BGMI, PUBG Mobile and Free Fire. The AI reads lobby and result screens from all three.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">How does the AI screenshot extraction work?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Upload your lobby and result screens from a match. PointCalc's AI reads the placements, kills and player stats off the images and fills everything in. You can check and edit any value before you publish.</p></div>
+        <div class="faq-a"><p>Upload a match&#39;s lobby and result screens. The AI reads placements, kills and player stats, and you can edit anything before you publish.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What if the AI reads something wrong?<span class="ic">+</span></button>
+        <div class="faq-a"><p>It flags anything it can&#39;t match, and you fix it before publishing. Clear, uncropped screenshots with the game in English work best.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How are ties broken?<span class="ic">+</span></button>
+        <div class="faq-a"><p>By placement by default. If your rules use kills, switch the points table&#39;s sort preference to Kills.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Does it work without internet?<span class="ic">+</span></button>
+        <div class="faq-a"><p>Calculating, manual entry and exports work offline. The AI and team sign-ups need internet.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Is PointCalc free?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Yes. The app is free to download, and the core features work without a subscription. Paid plans start at ₹30 a week for Premium and ₹150 a week for Premium + AI.</p>
+        <div class="faq-a"><p>Yes, the core features are free. Paid plans start at ₹30 a week, and Premium + AI at ₹150 a week.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Can teams sign up on their own?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Yes. Pick Open registration when you create a tournament and share the link. Captains fill in their team and players in their browser, without the app or an account. You approve each team in PointCalc, and approved teams fill your slots.</p></div>
+        <div class="faq-a"><p>Yes. Share your registration link, captains sign up in their browser, and you approve each team.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">What is PointCalc Studio?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Studio is a second app for people who make the designs. You open your own artwork, place the table, text and logos, and share it as a link. Whoever opens that link in PointCalc gets your design and can post results with it. If you only run tournaments and use the built-in templates, you don't need Studio.</p></div>
+        <div class="faq-a"><p>A second app for designers. Turn your own artwork into a design and share it as a link that imports into PointCalc. You don&#39;t need it if the built-in designs are enough.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">How is Studio priced?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Studio is free to download, and you pay when you publish. One design costs ₹79 (₹200 for a certificate or a table with a top-team block), and you pay for it only once. Studio Pro is ₹499 a month for as many designs as you like, but the links you make on it stop working when the plan ends.</p></div>
+        <div class="faq-a"><p>Free to download. One design is ₹79, paid once (₹200 for certificates and top-team tables). Studio Pro is ₹499 a month, and its links stop when the plan ends.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Can I customize designs with my own branding?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Yes. You can adjust colors, swap the background image and add as many custom logos as you need. For an entirely custom design, build it yourself in PointCalc Studio, or message us on WhatsApp or Instagram and we'll build it for you.</p></div>
+        <div class="faq-a"><p>Yes. Recolour any design, swap the background and add your logos. For a fully custom look, use Studio or message us.</p></div>
       </div>
     </div>
   </div>
@@ -562,12 +578,12 @@
 <!-- ============ FINAL CTA ============ -->
 <section class="pad cta cta-kit" id="download">
   <div class="wrap">
-    <div class="cta-card reveal">
+    <div class="cta-card">
       <h2>Run your next<br />tournament with PointCalc</h2>
-      <p>Free to download on iOS and Android, with more than 150K downloads so far.</p>
+      <p>Free on iOS and Android, with 150K+ downloads.</p>
       <div class="store-badges">
-        <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img decoding="async" loading="lazy" src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1752019200" alt="Download on the App Store" /></a>
-        <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img decoding="async" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" /></a>
+        <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img decoding="async" loading="lazy" src="img/badges/app-store.svg" width="120" height="40" alt="Download on the App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img decoding="async" loading="lazy" src="img/badges/google-play.svg" width="180" height="53" alt="Get it on Google Play" /></a>
       </div>
       <div class="cta-wall" aria-hidden="true"><img decoding="async" src="img/home/poster-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="img/home/warhead-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="img/home/poster-freefire-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="img/home/table-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="img/home/slotlist-freefire-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="img/home/fraggers-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="img/home/certificate-snax-blue-rock-may.webp" alt="" loading="lazy" /></div>
     </div>
@@ -641,42 +657,38 @@
     q.parentElement.classList.toggle('open');
   });
 
-  // template vault: duplicate tracks for seamless loop
-  document.querySelectorAll('.vault-track').forEach(t => { t.innerHTML += t.innerHTML; });
+  // hero deck: tap a back card and it swaps places with the one in front
+  (function () {
+    var deck = document.getElementById('heroDeck'); if (!deck) return;
+    deck.addEventListener('click', function (e) {
+      var c = e.target.closest('.deck-card'); if (!c || c.dataset.pos === 'front') return;
+      var f = deck.querySelector('[data-pos="front"]');
+      f.dataset.pos = c.dataset.pos; f.removeAttribute('aria-current');
+      c.dataset.pos = 'front'; c.setAttribute('aria-current', 'true');
+    });
+  })();
 
-  // reveal on scroll
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach((el, i) => {
-    el.style.transitionDelay = (Math.min(i % 4, 3) * 60) + 'ms';
-    io.observe(el);
-  });
+  // hero dock: on a phone, send the one button straight to that phone's store
+  (function () {
+    var a = document.getElementById('dockCta'); if (!a) return;
+    var ua = navigator.userAgent;
+    if (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) a.href = 'https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141';
+    else if (/Android/.test(ua)) a.href = 'https://play.google.com/store/apps/details?id=com.pointcalc.global';
+  })();
 
   // ---- robust in-page anchor handling for shared section links ----
-  // Fixes: sticky-nav overlap, layout shift from marquee/vault duplication
-  // after the browser's initial jump, and .reveal hiding the linked target.
+  // Fixes: sticky-nav overlap and late layout shift after the browser's initial jump.
   var NAV_OFFSET = 92;
-  function revealAround(el) {
-    document.querySelectorAll('.reveal').forEach(function (r) {
-      if (r === el || el.contains(r) || r.contains(el)) {
-        r.style.transitionDelay = '0ms';
-        r.classList.add('in');
-        io.unobserve(r);
-      }
-    });
-  }
   function scrollToHash(hash, smooth) {
     if (!hash || hash === '#') return false;
     var el;
     try { el = document.querySelector(hash); } catch (e) { return false; }
     if (!el) return false;
-    revealAround(el);
     var go = function () {
       var y = el.getBoundingClientRect().top + window.pageYOffset - NAV_OFFSET;
       window.scrollTo({ top: Math.max(0, y), behavior: smooth ? 'smooth' : 'auto' });
     };
-    // wait two frames so duplicated marquee/vault tracks + fonts settle first
+    // wait two frames so images and fonts settle first
     requestAnimationFrame(function () { requestAnimationFrame(go); });
     return true;
   }
@@ -718,23 +730,45 @@
 <script>
   // theme toggle (dark default / light)
   (function(){
-    var btn = document.getElementById('themeBtn'); if (!btn) return;
+    var btns = document.querySelectorAll('.theme-btn'); if (!btns.length) return;
     var meta = document.querySelector('meta[name="theme-color"]');
     function sync(){
       var light = document.documentElement.getAttribute('data-theme') === 'light';
-      if (meta) meta.setAttribute('content', light ? '#faf6f5' : '#08080b');
-      btn.setAttribute('aria-pressed', light ? 'true' : 'false');
+      if (meta) meta.setAttribute('content', light ? '#ffffff' : '#08080b');
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', light ? 'true' : 'false'); });
     }
-    btn.addEventListener('click', function(){
+    btns.forEach(function (x) { x.addEventListener('click', function(){
       var r = document.documentElement;
       var light = r.getAttribute('data-theme') === 'light';
       if (light) { r.removeAttribute('data-theme'); } else { r.setAttribute('data-theme', 'light'); }
       try { localStorage.setItem('pc-theme', light ? 'dark' : 'light'); } catch (e) {}
       sync();
-    });
+    }); });
     sync();
   })();
 </script>
 <script>document.querySelectorAll('.sf-compare').forEach(function(c){var r=c.querySelector('input');function s(){c.style.setProperty('--pos',r.value+'%');}r.addEventListener('input',s);s();});</script>
+<script>
+  // phone menu: a full-screen sheet. It locks the page behind it and closes on a link, on Escape,
+  // or when the screen gets wide. On the home page the bar's Download hides while the hero dock shows.
+  (function () {
+    var nav = document.getElementById('nav'), b = document.getElementById('burger'); if (!nav || !b) return;
+    var root = document.documentElement;
+    function set(open) { nav.classList.toggle('open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+    new MutationObserver(function () { root.classList.toggle('nav-locked', nav.classList.contains('open')); }).observe(nav, { attributes: true, attributeFilter: ['class'] });
+    nav.querySelector('.nav-links').addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); b.focus(); } });
+    var wide = matchMedia('(min-width: 941px)');
+    (wide.addEventListener ? wide.addEventListener.bind(wide, 'change') : wide.addListener.bind(wide))(function (m) { if (m.matches) set(false); });
+    var dock = document.querySelector('.hero .dock');
+    if (dock && 'IntersectionObserver' in window) new IntersectionObserver(function (es) { nav.classList.toggle('dock-on', es[0].isIntersecting); }).observe(dock);
+    // on a phone, Download goes straight to that phone's store
+    var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), android = /Android/.test(ua);
+    document.querySelectorAll('[data-store]').forEach(function (a) {
+      if (ios) a.href = 'https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141';
+      else if (android) a.href = 'https://play.google.com/store/apps/details?id=com.pointcalc.global';
+    });
+  })();
+</script>
 </body>
 </html>

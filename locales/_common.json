@@ -1,35 +1,122 @@
 {
   "en": {
-    "nav": { "how": "How it works", "features": "Features", "designs": "Designs", "guide": "Guide", "pricing": "Pricing", "faq": "FAQ", "download": "Download" },
+    "nav": {
+      "how": "How it works",
+      "features": "Features",
+      "designs": "Designs",
+      "guide": "Guide",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "download": "Download",
+      "close": "Close",
+      "dark": "Dark",
+      "light": "Light"
+    },
     "footer": {
       "tagline": "Tournament graphics from your match screenshots, for BGMI, PUBG Mobile and Free Fire. Made in India by xbeastop.",
-      "product": "Product", "download": "Download", "connect": "Connect",
-      "links": { "features": "Features", "designs": "Designs", "guide": "Guide", "pricing": "Pricing", "faq": "FAQ", "appstore": "App Store", "googleplay": "Google Play", "instagram": "Instagram", "email": "Email", "privacy": "Privacy" },
+      "product": "Product",
+      "download": "Download",
+      "connect": "Connect",
+      "links": {
+        "features": "Features",
+        "designs": "Designs",
+        "guide": "Guide",
+        "pricing": "Pricing",
+        "faq": "FAQ",
+        "appstore": "App Store",
+        "googleplay": "Google Play",
+        "instagram": "Instagram",
+        "email": "Email",
+        "privacy": "Privacy"
+      },
       "rights": "© 2026 PointCalc. All rights reserved.",
       "builtby": "Built by"
     },
-    "aria": { "language": "Language", "theme": "Toggle light/dark theme", "menu": "Menu" }
+    "aria": {
+      "language": "Language",
+      "theme": "Toggle light/dark theme",
+      "menu": "Menu",
+      "themeSwitch": "Switch between dark and light theme"
+    }
   },
   "ar": {
-    "nav": { "how": "كيف يعمل", "features": "المزايا", "designs": "التصاميم", "guide": "الدليل", "pricing": "الأسعار", "faq": "الأسئلة الشائعة", "download": "تحميل" },
+    "nav": {
+      "how": "كيف يعمل",
+      "features": "المزايا",
+      "designs": "التصاميم",
+      "guide": "الدليل",
+      "pricing": "الأسعار",
+      "faq": "الأسئلة الشائعة",
+      "download": "تحميل",
+      "close": "إغلاق",
+      "dark": "داكن",
+      "light": "فاتح"
+    },
     "footer": {
       "tagline": "تصاميم البطولات من لقطات مبارياتك، لـ BGMI وPUBG Mobile وFree Fire. صُنع في الهند بواسطة xbeastop.",
-      "product": "المنتج", "download": "تحميل", "connect": "تواصل",
-      "links": { "features": "المزايا", "designs": "التصاميم", "guide": "الدليل", "pricing": "الأسعار", "faq": "الأسئلة الشائعة", "appstore": "App Store", "googleplay": "Google Play", "instagram": "Instagram", "email": "البريد الإلكتروني", "privacy": "الخصوصية" },
+      "product": "المنتج",
+      "download": "تحميل",
+      "connect": "تواصل",
+      "links": {
+        "features": "المزايا",
+        "designs": "التصاميم",
+        "guide": "الدليل",
+        "pricing": "الأسعار",
+        "faq": "الأسئلة الشائعة",
+        "appstore": "App Store",
+        "googleplay": "Google Play",
+        "instagram": "Instagram",
+        "email": "البريد الإلكتروني",
+        "privacy": "الخصوصية"
+      },
       "rights": "© 2026 PointCalc. جميع الحقوق محفوظة.",
       "builtby": "بُني بواسطة"
     },
-    "aria": { "language": "اللغة", "theme": "التبديل بين الوضع الفاتح والداكن", "menu": "القائمة" }
+    "aria": {
+      "language": "اللغة",
+      "theme": "التبديل بين الوضع الفاتح والداكن",
+      "menu": "القائمة",
+      "themeSwitch": "التبديل بين الوضع الداكن والفاتح"
+    }
   },
   "tr": {
-    "nav": { "how": "Nasıl çalışır", "features": "Özellikler", "designs": "Tasarımlar", "guide": "Rehber", "pricing": "Fiyatlar", "faq": "SSS", "download": "İndir" },
+    "nav": {
+      "how": "Nasıl çalışır",
+      "features": "Özellikler",
+      "designs": "Tasarımlar",
+      "guide": "Rehber",
+      "pricing": "Fiyatlar",
+      "faq": "SSS",
+      "download": "İndir",
+      "close": "Kapat",
+      "dark": "Koyu",
+      "light": "Açık"
+    },
     "footer": {
       "tagline": "BGMI, PUBG Mobile ve Free Fire için maç ekran görüntülerinden turnuva görselleri. xbeastop tarafından Hindistan'da yapıldı.",
-      "product": "Ürün", "download": "İndir", "connect": "Bağlan",
-      "links": { "features": "Özellikler", "designs": "Tasarımlar", "guide": "Rehber", "pricing": "Fiyatlar", "faq": "SSS", "appstore": "App Store", "googleplay": "Google Play", "instagram": "Instagram", "email": "E-posta", "privacy": "Gizlilik" },
+      "product": "Ürün",
+      "download": "İndir",
+      "connect": "Bağlan",
+      "links": {
+        "features": "Özellikler",
+        "designs": "Tasarımlar",
+        "guide": "Rehber",
+        "pricing": "Fiyatlar",
+        "faq": "SSS",
+        "appstore": "App Store",
+        "googleplay": "Google Play",
+        "instagram": "Instagram",
+        "email": "E-posta",
+        "privacy": "Gizlilik"
+      },
       "rights": "© 2026 PointCalc. Tüm hakları saklıdır.",
       "builtby": "Yapımcı:"
     },
-    "aria": { "language": "Dil", "theme": "Açık/koyu temayı değiştir", "menu": "Menü" }
+    "aria": {
+      "language": "Dil",
+      "theme": "Açık/koyu temayı değiştir",
+      "menu": "Menü",
+      "themeSwitch": "Koyu ve açık tema arasında geç"
+    }
   }
 }

@@ -588,6 +588,181 @@
    "en": "The organizer's Pending list with each team's players and proof",
    "ar": "قائمة الطلبات المعلّقة لدى المنظّم مع لاعبي كل فريق وإثباته",
    "tr": "Organizatörün bekleyenler listesi, her takımın oyuncuları ve kanıtıyla"
+  },
+  {
+   "en": "From team <span class=\"nowrap\">sign-ups</span> to the winner&#39;s certificate",
+   "ar": "من <span class=\"nowrap\">تسجيل الفرق</span> إلى شهادة الفائز",
+   "tr": "Takım <span class=\"nowrap\">kayıtlarından</span> kazananın sertifikasına"
+  },
+  {
+   "en": "Everything on this page is in the app today, for BGMI, PUBG Mobile and Free Fire.",
+   "ar": "كل ما في هذه الصفحة موجود في التطبيق اليوم، لـ BGMI وPUBG Mobile وFree Fire.",
+   "tr": "Bu sayfadaki her şey bugün uygulamada var; BGMI, PUBG Mobile ve Free Fire için."
+  },
+  {
+   "en": "Upload the result screen and get a finished points table",
+   "ar": "ارفع لقطة النتائج واحصل على جدول نقاط جاهز",
+   "tr": "Sonuç ekranını yükle, hazır bir puan tablosu al"
+  },
+  {
+   "en": "The AI reads placements and kills off your lobby and result screens. You check the numbers and publish.",
+   "ar": "يقرأ الذكاء الاصطناعي الترتيب والقتلات من لقطات اللوبي والنتائج. تراجع الأرقام ثم تنشر.",
+   "tr": "Yapay zekâ sıralamaları ve kill'leri lobi ve sonuç ekranlarından okur. Sen sayıları kontrol edip yayınlarsın."
+  },
+  {
+   "en": "Lobby screens give teams, slots and players",
+   "ar": "لقطات اللوبي تعطي الفرق والخانات واللاعبين",
+   "tr": "Lobi ekranları takımları, slotları ve oyuncuları verir"
+  },
+  {
+   "en": "Result screens give placements and kills",
+   "ar": "لقطات النتائج تعطي الترتيب والقتلات",
+   "tr": "Sonuç ekranları sıralamaları ve kill'leri verir"
+  },
+  {
+   "en": "Table, fraggers, MVPs and warhead fill in",
+   "ar": "الجدول وأبرز اللاعبين وأفضل اللاعبين وأقوى الفرق تمتلئ تلقائيًا",
+   "tr": "Tablo, fragçılar, MVP'ler ve Warhead dolar"
+  },
+  {
+   "en": "Change any number by hand",
+   "ar": "غيّر أي رقم يدويًا",
+   "tr": "Herhangi bir sayıyı elle değiştir"
+  },
+  {
+   "en": "Captains fill in a form in their browser. You check their proof, approve them and split them into groups.",
+   "ar": "يملأ القادة نموذجًا في المتصفح. تراجع إثباتهم، وتوافق عليهم، وتقسّمهم إلى مجموعات.",
+   "tr": "Kaptanlar tarayıcılarında bir form doldurur. Sen kanıtlarını kontrol eder, onaylar ve gruplara ayırırsın."
+  },
+  {
+   "en": "Entry tasks with screenshot proof",
+   "ar": "مهام دخول مع إثبات باللقطات",
+   "tr": "Ekran görüntüsü kanıtlı katılım görevleri"
+  },
+  {
+   "en": "Reject with a reason the captain can fix",
+   "ar": "ارفض مع سبب يستطيع القائد إصلاحه",
+   "tr": "Kaptanın düzeltebileceği bir gerekçeyle reddet"
+  },
+  {
+   "en": "Message every captain on WhatsApp",
+   "ar": "راسل كل قائد على WhatsApp",
+   "tr": "Her kaptana WhatsApp'tan mesaj at"
+  },
+  {
+   "en": "Up to 50 teams on Premium, 1000 on bigger plans",
+   "ar": "حتى 50 فريقًا مع Premium، و1000 في الخطط الأكبر",
+   "tr": "Premium'da 50 takıma, büyük planlarda 1000'e kadar"
+  },
+  {
+   "en": "Set your own placement and kill points once, and every match is counted the same way.",
+   "ar": "حدّد نقاط الترتيب والقتل مرة واحدة، وتُحسب كل مباراة بالطريقة نفسها.",
+   "tr": "Sıralama ve kill puanlarını bir kez belirle, her maç aynı şekilde sayılsın."
+  },
+  {
+   "en": "Your own point system",
+   "ar": "نظام نقاطك الخاص",
+   "tr": "Kendi puan sistemin"
+  },
+  {
+   "en": "Ties broken by kills or placement",
+   "ar": "كسر التعادل بالقتلات أو الترتيب",
+   "tr": "Eşitlikler kill'e ya da sıralamaya göre bozulur"
+  },
+  {
+   "en": "The boards your audience screenshots and shares, made from the match data you already have.",
+   "ar": "اللوحات التي يلتقطها جمهورك ويشاركها، مصنوعة من بيانات المباريات التي لديك.",
+   "tr": "Kitlenin ekran görüntüsü alıp paylaştığı panolar, zaten sahip olduğun maç verilerinden."
+  },
+  {
+   "en": "Warhead ranks teams by kills",
+   "ar": "أقوى الفرق يرتّب الفرق حسب القتلات",
+   "tr": "Warhead takımları kill'e göre sıralar"
+  },
+  {
+   "en": "Top fraggers ranks your best players",
+   "ar": "أبرز اللاعبين يرتّب أفضل لاعبيك",
+   "tr": "En iyi fragçılar en iyi oyuncularını sıralar"
+  },
+  {
+   "en": "BGMI or Free Fire character art",
+   "ar": "رسوم شخصيات BGMI أو Free Fire",
+   "tr": "BGMI ya da Free Fire karakter görselleri"
+  },
+  {
+   "en": "Add your teams once, and the graphics around the matches make themselves.",
+   "ar": "أضِف فرقك مرة واحدة، وتُصنع تصاميم ما حول المباريات تلقائيًا.",
+   "tr": "Takımlarını bir kez ekle, maçların etrafındaki görseller kendiliğinden hazırlanır."
+  },
+  {
+   "en": "A slot list from your team roster",
+   "ar": "قائمة خانات من قائمة فرقك",
+   "tr": "Takım listenden bir slot listesi"
+  },
+  {
+   "en": "A poster for every squad",
+   "ar": "بوستر لكل فريق",
+   "tr": "Her takım için bir poster"
+  },
+  {
+   "en": "Certificates for your winners",
+   "ar": "شهادات لفائزيك",
+   "tr": "Kazananların için sertifikalar"
+  },
+  {
+   "en": "Also in the app",
+   "ar": "وأيضًا في التطبيق",
+   "tr": "Uygulamada ayrıca"
+  },
+  {
+   "en": "Small tools that save time on long event days. The <a class=\"inline-link\" href=\"../guide/index.html\">guide</a> shows each one.",
+   "ar": "أدوات صغيرة توفّر الوقت في أيام الفعاليات الطويلة. يشرح <a class=\"inline-link\" href=\"../guide/index.html\">الدليل</a> كل واحدة منها.",
+   "tr": "Uzun etkinlik günlerinde zaman kazandıran küçük araçlar. <a class=\"inline-link\" href=\"../guide/index.html\">Rehber</a> her birini gösterir."
+  },
+  {
+   "en": "Fix any past match, and every table updates right away.",
+   "ar": "صحّح أي مباراة سابقة، وتتحدّث كل الجداول فورًا.",
+   "tr": "Geçmiş bir maçı düzelt, tüm tablolar hemen güncellenir."
+  },
+  {
+   "en": "Send it to a co-host as a file, and they carry on where you left off.",
+   "ar": "أرسلها إلى منظّم مشارك كملف، فيكمل من حيث توقفت.",
+   "tr": "Ortak yöneticiye dosya olarak gönder, kaldığın yerden devam etsin."
+  },
+  {
+   "en": "Players send their roster as a file, and you drop it into a slot.",
+   "ar": "يرسل اللاعبون تشكيلتهم كملف، وتضعها أنت في خانة.",
+   "tr": "Oyuncular kadrolarını dosya olarak gönderir, sen bir slota bırakırsın."
+  },
+  {
+   "en": "Merge tournaments into one set of season standings.",
+   "ar": "ادمج البطولات في ترتيب موسم واحد.",
+   "tr": "Turnuvaları tek bir sezon sıralamasında birleştir."
+  },
+  {
+   "en": "Android backs up to Google Drive. On iPhone, you save a backup file.",
+   "ar": "يحفظ Android نسخة احتياطية على Google Drive. وعلى iPhone تحفظ ملف نسخة احتياطية.",
+   "tr": "Android, Google Drive'a yedekler. iPhone'da bir yedek dosyası kaydedersin."
+  },
+  {
+   "en": "Import teams from Excel or CSV, and use your own backgrounds.",
+   "ar": "استورد الفرق من Excel أو CSV، واستخدم خلفياتك الخاصة.",
+   "tr": "Takımları Excel ya da CSV'den içe aktar, kendi arka planlarını kullan."
+  },
+  {
+   "en": "Point presets, match multipliers, and bonus or penalty points.",
+   "ar": "إعدادات نقاط جاهزة، ومضاعفات للمباريات، ونقاط مكافأة أو جزاء.",
+   "tr": "Puan ön ayarları, maç çarpanları ve bonus ya da ceza puanları."
+  },
+  {
+   "en": "Save any design in high resolution for Instagram, WhatsApp or Discord.",
+   "ar": "احفظ أي تصميم بدقة عالية لـ Instagram أو WhatsApp أو Discord.",
+   "tr": "Herhangi bir tasarımı Instagram, WhatsApp veya Discord için yüksek çözünürlükte kaydet."
+  },
+  {
+   "en": "You talk to the developer. Paid plans get replies first.",
+   "ar": "تتحدث مع المطوّر مباشرة. والخطط المدفوعة تحصل على الرد أولًا.",
+   "tr": "Geliştiriciyle konuşursun. Ücretli planlar önce yanıt alır."
   }
  ]
 }

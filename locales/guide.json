@@ -1079,6 +1079,31 @@
    "en": "Terms",
    "ar": "الشروط",
    "tr": "Koşullar"
+  },
+  {
+   "en": "How to use PointCalc, from setup to team <span class=\"nowrap\">sign-ups</span>",
+   "ar": "كيف تستخدم PointCalc، من الإعداد إلى <span class=\"nowrap\">تسجيل الفرق</span>",
+   "tr": "<span lang=\"en\">PointCalc</span> nasıl kullanılır: kurulumdan takım <span class=\"nowrap\">kayıtlarına</span>"
+  },
+  {
+   "en": "Every feature, step by step, with screenshots from the app. Read it top to bottom or jump to a chapter.",
+   "ar": "كل ميزة خطوة بخطوة، مع لقطات من التطبيق. اقرأه من البداية إلى النهاية أو انتقل إلى أي فصل.",
+   "tr": "Her özellik adım adım, uygulamadan ekran görüntüleriyle. Baştan sona oku ya da bir bölüme atla."
+  },
+  {
+   "en": "Create",
+   "ar": "أنشئ",
+   "tr": "Oluştur"
+  },
+  {
+   "en": "Calculate",
+   "ar": "احسب",
+   "tr": "Hesapla"
+  },
+  {
+   "en": "Publish",
+   "ar": "انشر",
+   "tr": "Yayınla"
   }
  ]
 }

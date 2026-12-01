@@ -17,6 +17,8 @@ const LOCALES = {
   tr: { dir: 'ltr', native: 'Türkçe', code: 'TR' },
 };
 const SITE = 'https://pointcalc.in/';
+// bump with styles.css / rtl.css changes so browsers drop their cached copy
+const CSS_VERSION = '20261201';
 const common = JSON.parse(read('locales/_common.json'));
 
 const localizedPage = (sitePath) => {
@@ -37,10 +39,11 @@ function rewriteUrls(html, pagePath, locale) {
   return html.replace(/\b(href|src)="([^"]*)"/g, (all, attr, url) => {
     if (!url || /^(https?:|mailto:|tel:|data:|#|\/\/|javascript:)/.test(url)) return all;
     const [path, hash = ''] = url.split('#');
-    const abs = new URL(path, SITE + pagePath).pathname.slice(1);
+    const parsed = new URL(path, SITE + pagePath);
+    const abs = parsed.pathname.slice(1);
     const page = localizedPage(abs);
     const target = page !== null ? locale + '/' + page + (abs.endsWith('index.html') || abs === page ? 'index.html' : '') : abs;
-    return `${attr}="${relative(outDir, target)}${hash ? '#' + hash : ''}"`;
+    return `${attr}="${relative(outDir, target)}${parsed.search}${hash ? '#' + hash : ''}"`;
   });
 }
 
@@ -48,6 +51,15 @@ function switcher(pagePath, locale) {
   const outDir = locale + '/' + pagePath;
   const link = (code, native, target, extra) =>
     `<a class="ln${code === locale ? ' on' : ''}" href="${relative(outDir, target + 'index.html')}" lang="${code}" hreflang="${code}"${extra}><span class="ln-native">${native}</span><span class="ln-code">${code.toUpperCase()}</span></a>`;
+  return link('en', 'English', pagePath, '') +
+    Object.entries(LOCALES).map(([c, L]) => link(c, L.native, c + '/' + pagePath, L.dir === 'rtl' ? ' dir="rtl"' : '')).join('');
+}
+
+// the phone menu sheet lists the languages by name; the current one is marked
+function sheetLangs(pagePath, locale) {
+  const outDir = locale + '/' + pagePath;
+  const link = (code, native, target, extra) =>
+    `<a${code === locale ? ' class="on"' : ''} href="${relative(outDir, target + 'index.html')}" lang="${code}" hreflang="${code}"${extra}>${native}</a>`;
   return link('en', 'English', pagePath, '') +
     Object.entries(LOCALES).map(([c, L]) => link(c, L.native, c + '/' + pagePath, L.dir === 'rtl' ? ' dir="rtl"' : '')).join('');
 }
@@ -123,13 +135,14 @@ for (const key of BUILT) {
     html = rewriteUrls(rebuildFaqLd(out.html), pagePath, locale);
     html = html.replace(/(<div class="lang-menu" role="menu">)[\s\S]*?(<\/div>)/, `$1${switcher(pagePath, locale)}$2`);
     html = html.replace(/(<button class="lang-btn"[\s\S]*?<\/svg><span>)EN(<\/span>)/, `$1${L.code}$2`);
+    html = html.replace(/(<div class="nav-langs"[^>]*>)[\s\S]*?(<\/div>)/, `$1${sheetLangs(pagePath, locale)}$2`);
     const url = SITE + locale + '/' + pagePath;
     html = html.replace(/(<link rel="canonical" href=")[^"]*(")/, `$1${url}$2`)
       .replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${url}$2`)
       .replace(/(<meta property="og:locale" content=")[^"]*(")/, `$1${locale === 'ar' ? 'ar_AR' : 'tr_TR'}$2`);
     if (locale === 'ar') {
-      html = html.replace(/(<link rel="stylesheet" href="[^"]*styles\.css"[^>]*>)/,
-        `$1\n<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />\n<link rel="stylesheet" href="${relative(locale + '/' + pagePath, 'rtl.css')}" />`);
+      html = html.replace(/(<link rel="stylesheet" href="[^"]*styles\.css[^"]*"[^>]*>)/,
+        `$1\n<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />\n<link rel="stylesheet" href="${relative(locale + '/' + pagePath, 'rtl.css')}?v=${CSS_VERSION}" />`);
     }
     const m = meta?.[locale];
     if (m?.title) html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${m.title}</title>`)

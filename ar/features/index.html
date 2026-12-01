@@ -32,9 +32,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../../styles.css" />
+<link rel="stylesheet" href="../../styles.css?v=20261201" />
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../../rtl.css" />
+<link rel="stylesheet" href="../../rtl.css?v=20261201" />
 <link rel="alternate" hreflang="en" href="https://pointcalc.in/features/">
 <link rel="alternate" hreflang="ar" href="https://pointcalc.in/ar/features/">
 <link rel="alternate" hreflang="tr" href="https://pointcalc.in/tr/features/">
@@ -47,16 +47,22 @@
 <nav class="nav" id="nav">
   <div class="wrap nav-inner">
     <a class="brand" lang="en" href="../index.html"><img src="https://pointcalc.in/icon.png" alt="PointCalc" />PointCalc</a>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
       <a class="on" href="index.html">المزايا</a><a href="../index.html#studio">Studio</a><a href="../designs/index.html">التصاميم</a><a href="../guide/index.html">الدليل</a><a href="../index.html#pricing">الأسعار</a><a href="../faq/index.html">الأسئلة الشائعة</a>
+    <span class="nav-space" aria-hidden="true"></span>
     <a class="btn btn-acid nav-cta" href="../index.html#download">تحميل</a>
+    <div class="nav-foot">
+      <div class="nav-langs" role="group" aria-label="اللغة"><a href="../../features/index.html" lang="en" hreflang="en">English</a><a class="on" href="index.html" lang="ar" hreflang="ar" dir="rtl">العربية</a><a href="../../tr/features/index.html" lang="tr" hreflang="tr">Türkçe</a></div>
+      <button class="theme-btn theme-row" type="button" aria-label="التبديل بين الوضع الداكن والفاتح"><span class="tr-d">داكن</span><span class="tr-l">فاتح</span></button>
+    </div>
     </div>
     <div class="lang" id="langSwitch">
         <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="اللغة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg><span>AR</span><svg class="lang-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="lang-menu" role="menu"><a class="ln" href="../../features/index.html" lang="en" hreflang="en"><span class="ln-native">English</span><span class="ln-code">EN</span></a><a class="ln on" href="index.html" lang="ar" hreflang="ar" dir="rtl"><span class="ln-native">العربية</span><span class="ln-code">AR</span></a><a class="ln" href="../../tr/features/index.html" lang="tr" hreflang="tr"><span class="ln-native">Türkçe</span><span class="ln-code">TR</span></a></div>
       </div>
     <button class="theme-btn" id="themeBtn" aria-label="التبديل بين الوضع الفاتح والداكن"><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button>
-    <button class="nav-burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="btn btn-acid nav-get" href="../index.html#download" data-store>تحميل</a>
+    <button class="nav-burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="navLinks"><span class="nb-open">القائمة</span><span class="nb-close" aria-hidden="true">إغلاق</span></button>
   </div>
 </nav>
 <span id="pc-main" tabindex="-1"></span>
@@ -65,9 +71,9 @@
 <section class="page-hero fhero">
   <div class="fhero-bg" aria-hidden="true"></div>
   <div class="wrap">
-    <h1>كل ما تحتاجه <span class="em">لإدارة بطولة.</span></h1>
-    <p>مصمّم لمنظّمي BGMI و PUBG Mobile و Free Fire. كل ما في هذه الصفحة موجود في التطبيق اليوم، فلا حاجة لجداول البيانات ولا فوتوشوب ولا نسخ الأرقام من اللقطات.</p>
-    <nav class="fhero-pills" aria-label="Jump to feature">
+    <h1>من <span class="nowrap">تسجيل الفرق</span> إلى شهادة الفائز</h1>
+    <p>كل ما في هذه الصفحة موجود في التطبيق اليوم، لـ BGMI وPUBG Mobile وFree Fire.</p>
+    <nav class="fhero-jump" aria-label="Jump to feature">
       <a href="#ai">الاستخراج بالذكاء الاصطناعي</a>
       <a href="#registration">تسجيل الفرق</a>
       <a href="#tables">جداول النقاط</a>
@@ -75,12 +81,6 @@
       <a href="#broadcast">قوائم الخانات والبوسترات</a>
       <a href="#more">مزايا أخرى</a>
     </nav>
-    <div class="fhero-stats">
-      <span><b>190+</b> قالب</span>
-      <span><b>3</b> ألعاب</span>
-      <span><b>150K<span class="s">+</span></b> تنزيل</span>
-      <span><b>4.9<span class="s">★</span></b> App Store</span>
-    </div>
   </div>
 </section>
 
@@ -89,14 +89,13 @@
   <div class="wrap">
     <div class="frow" id="ai">
       <div>
-        <h2>ارفع لقطة. واحصل على جدول جاهز.</h2>
-        <p>يقرأ الذكاء الاصطناعي في PointCalc لقطات اللوبي والنتائج من BGMI و PUBG Mobile و Free Fire. يلتقط المراكز والقتلات، ثم يُنشئ جدول نقاطك وأبرز اللاعبين وأفضل اللاعبين (MVP) وإحصاءات أقوى الفرق. تراجع الأرقام، وتصحّح ما تريد، ثم تنشر، وكل ذلك داخل التطبيق.</p>
+        <h2>ارفع لقطة النتائج واحصل على جدول نقاط جاهز</h2>
+        <p>يقرأ الذكاء الاصطناعي الترتيب والقتلات من لقطات اللوبي والنتائج. تراجع الأرقام ثم تنشر.</p>
         <ul class="checklist">
-          <li><span class="ck" aria-hidden="true"></span><span>لقطات اللوبي تعطي أسماء الفرق وترتيب الخانات ومعرّفات اللاعبين</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>لقطات النتائج تعطي المراكز والقتلات لكل فريق</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>جدول النقاط وأبرز اللاعبين وأفضل اللاعبين وأقوى الفرق تُملأ منها</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>ارفع مباراة كاملة دفعة واحدة مع Premium + AI</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>غيّر أي قيمة يدويًا عند الحاجة</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>لقطات اللوبي تعطي الفرق والخانات واللاعبين</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>لقطات النتائج تعطي الترتيب والقتلات</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>الجدول وأبرز اللاعبين وأفضل اللاعبين وأقوى الفرق تمتلئ تلقائيًا</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>غيّر أي رقم يدويًا</span></li>
         </ul>
       </div>
       <div class="fmedia">
@@ -111,14 +110,12 @@
     <div class="frow rev" id="registration">
       <div>
         <h2>تسجّل الفرق من رابط واحد.</h2>
-        <p>شارك رابطًا واحدًا في مجموعاتك. يفتحه القادة في المتصفح ويملؤون بيانات فريقهم ولاعبيهم ومهام الدخول. يصلك تنبيه مع كل تسجيل، فتراجع الإثبات وتوافق على الفرق في التطبيق. وعندما تمتلئ الخانات، قسّمها إلى مجموعات وابدأ الحساب.</p>
+        <p>يملأ القادة نموذجًا في المتصفح. تراجع إثباتهم، وتوافق عليهم، وتقسّمهم إلى مجموعات.</p>
         <ul class="checklist">
-          <li><span class="ck" aria-hidden="true"></span><span>مهام الدخول مع إثبات: لقطة شاشة أو إجابة قصيرة أو علامة صح</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>وافق على الفريق، أو ارفضه مع سبب يستطيع القائد إصلاحه</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>اسحب الفرق بين الخانات، أو أضِف فريقًا مدعوًّا بنفسك</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>قسّم الفرق إلى مجموعات، فتصبح كل مجموعة بطولة مستقلة</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>راسل كل القادة على WhatsApp، مجموعة تلو الأخرى</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>حتى 50 فريقًا مع Premium، وحتى 1000 مع حزمة المنظِّم وباقات AI</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>مهام دخول مع إثبات باللقطات</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>ارفض مع سبب يستطيع القائد إصلاحه</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>راسل كل قائد على WhatsApp</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>حتى 50 فريقًا مع Premium، و1000 في الخطط الأكبر</span></li>
         </ul>
         <p class="frow-actions"><a class="btn btn-ghost" href="https://youtu.be/XHOm4ZCKQLw">شاهد الدليل في 5 دقائق</a></p>
       </div>
@@ -134,12 +131,11 @@
     <div class="frow" id="tables">
       <div>
         <h2>ترتيب جديد بعد كل مباراة.</h2>
-        <p>انشر جدول نقاط جديدًا بعد كل مباراة. حدّد قواعدك لنقاط المراكز ونقاط القتل وكسر التعادل ومضاعِفات المكافآت، ويحافظ PointCalc على الحساب نفسه في كل مبارياتك.</p>
+        <p>حدّد نقاط الترتيب والقتل مرة واحدة، وتُحسب كل مباراة بالطريقة نفسها.</p>
         <ul class="checklist">
-          <li><span class="ck" aria-hidden="true"></span><span>نظام نقاط مخصّص لكل بطولة</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>نظام نقاطك الخاص</span></li>
           <li><span class="ck" aria-hidden="true"></span><span>ترتيب يومي وإجمالي</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>اكسر التعادل بالقتلات أو بالمركز</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>صور جاهزة للتصدير بألوان علامتك</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>كسر التعادل بالقتلات أو الترتيب</span></li>
         </ul>
       </div>
       <div class="fmedia">
@@ -154,12 +150,11 @@
     <div class="frow rev" id="stats">
       <div>
         <h2>لوحات أقوى الفرق وأبرز اللاعبين.</h2>
-        <p>لوحات القتلات التي يلتقط جمهورك صورها. يرتّب «أقوى الفرق» الفرق حسب مجموع القتلات، ويرتّب «أبرز اللاعبين» أفضل لاعبيك في بطاقات MVP. وكلاهما يأتي من بيانات المباريات التي أدخلتها. ويمكنك تبديل رسوم الشخصيات بين BGMI و Free Fire.</p>
+        <p>اللوحات التي يلتقطها جمهورك ويشاركها، مصنوعة من بيانات المباريات التي لديك.</p>
         <ul class="checklist">
-          <li><span class="ck" aria-hidden="true"></span><span>أقوى الفرق: ترتيب قتلات الفرق على منصّة التتويج</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>أبرز اللاعبين: لاعبوك الأكثر قتلًا، بالترتيب</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>تُصنع من بيانات المباراة نفسها</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>رسوم شخصيات وثيمات خاصة بكل لعبة</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>أقوى الفرق يرتّب الفرق حسب القتلات</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>أبرز اللاعبين يرتّب أفضل لاعبيك</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>رسوم شخصيات BGMI أو Free Fire</span></li>
         </ul>
       </div>
       <div class="fmedia">
@@ -174,12 +169,11 @@
     <div class="frow" id="broadcast">
       <div>
         <h2>قوائم الخانات والبوسترات والشهادات.</h2>
-        <p>وكل ما حول المباريات أيضًا. أضِف الفرق واللاعبين والشعارات في التطبيق، ويرتّب PointCalc قائمة الخانات لك. وتحصل أيضًا على بوستر لكل فريق وشهادات لأصحاب المراكز الأولى، وكلها بألوانك.</p>
+        <p>أضِف فرقك مرة واحدة، وتُصنع تصاميم ما حول المباريات تلقائيًا.</p>
         <ul class="checklist">
-          <li><span class="ck" aria-hidden="true"></span><span>قوائم خانات تُرتَّب من قائمة فرقك</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>بوستر لكل فريق في الفعالية</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>شهادات للفائزين بالأسماء وهوية الفعالية</span></li>
-          <li><span class="ck" aria-hidden="true"></span><span>قوالب مجانية ومدفوعة لكل منها</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>قائمة خانات من قائمة فرقك</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>بوستر لكل فريق</span></li>
+          <li><span class="ck" aria-hidden="true"></span><span>شهادات لفائزيك</span></li>
         </ul>
       </div>
       <div class="fmedia">
@@ -192,47 +186,45 @@
   </div>
 </section>
 
-<!-- GRID: everything else -->
+<!-- ALSO IN THE APP: a list with rules, not a grid of cards -->
 <section class="pad" id="more">
   <div class="wrap">
-    <div class="section-head reveal">
-      <h2>كل ما يطلبه المنظّمون أيضًا</h2>
-      <p style="margin-top:18px"><a class="btn btn-ghost" href="../guide/index.html">اطّلع على الدليل الكامل</a></p>
+    <div class="section-head">
+      <h2>وأيضًا في التطبيق</h2>
+      <p>أدوات صغيرة توفّر الوقت في أيام الفعاليات الطويلة. يشرح <a class="inline-link" href="../guide/index.html">الدليل</a> كل واحدة منها.</p>
     </div>
-    <div class="feat-grid fbento">
-      <div class="feat spotlight reveal">
-        <div class="sp-copy">
-          <h3>عدّل أي مباراة في أي وقت</h3>
-          <p>افتح مباراة سابقة لتصحيح مركز أو قتلات أو نتائج لاعب واحد، أو احذف نقاطها كلها. ويتحدّث الترتيب فورًا في الجداول اليومية والإجمالية والموسمية.</p>
-        </div>
-        <div class="sp-media" aria-hidden="true">
-          <div class="strip">
-            <img src="../../designs/templates/premium/tables/table_snax_blue_february.webp" alt="" loading="lazy" />
-            <img src="../../designs/templates/premium/warheads/warhead_snax_jan_2026.webp" alt="" loading="lazy" />
-          </div>
-        </div>
+    <div class="more-lead">
+      <div>
+        <h3>عدّل أي مباراة في أي وقت</h3>
+        <p>صحّح أي مباراة سابقة، وتتحدّث كل الجداول فورًا.</p>
       </div>
-      <div class="feat miniwide a-heat reveal"><h3>شارِك بطولة</h3><p>صدّر البطولة كملف وسلّمها لمنظّم مشارك، لتتقاسما العمل في أيام الفعاليات الطويلة. ويكمل من حيث توقّفت.</p></div>
-      <div class="feat miniwide a-blue reveal"><h3>بطاقات الفرق</h3><p>يمكن للاعبين أيضًا تعبئة فريقهم وقائمتهم في التطبيق وإرسال ملف بطاقة الفريق إليك. افتحه في PointCalc وضعه في أي خانة.</p></div>
-      <div class="feat third reveal"><h3>إحصاءات أسبوعية وشهرية</h3><p>ادمج عدة بطولات في ترتيب موسمي واحد. تُجمع النقاط عبر الفعاليات، ويمكنك تسطيح النتيجة إلى جدول مستقل قابل للتعديل.</p></div>
-      <div class="feat third a-gold reveal"><h3>النسخ الاحتياطي والاستعادة</h3><p>على Android يُنسخ كل شيء احتياطيًا إلى Google Drive تلقائيًا. وعلى iOS تحفظ ملف نسخة احتياطية، وفي الحالتين يمكنك نقل كل شيء إلى هاتف جديد.</p></div>
-      <div class="feat third reveal"><h3>بياناتك وتصاميمك</h3><p>أنشئ بطولة من قالب Excel/CSV، واستورد خلفياتك الخاصة ليبدو كل تصميم بهويتك.</p></div>
-      <div class="feat third a-heat reveal"><h3>تحكّم كامل في التنقيط</h3><p>احفظ إعدادات نقاط مخصّصة مسبقًا، وطبّق مضاعِفات لكل مباراة في النهائيات، وأضِف نقاط مكافأة أو عقوبة مع سبب.</p></div>
-      <div class="feat third reveal"><h3>تصدير بنقرة واحدة</h3><p>احفظ أي تصميم كصورة عالية الدقة وانشره على Instagram أو WhatsApp أو خادم Discord الخاص بك.</p></div>
-      <div class="feat third a-blue reveal"><h3>دعم ذو أولوية</h3><p>تتحدث مع المطوّر مباشرة. وأصحاب الخطط المدفوعة يحصلون على الرد أولًا.</p></div>
+      <div class="more-art" aria-hidden="true">
+        <img src="../../designs/templates/premium/tables/table_snax_blue_february.webp" alt="" loading="lazy" />
+        <img src="../../designs/templates/premium/warheads/warhead_snax_jan_2026.webp" alt="" loading="lazy" />
+      </div>
     </div>
+    <dl class="more-list">
+      <div><dt>شارِك بطولة</dt><dd>أرسلها إلى منظّم مشارك كملف، فيكمل من حيث توقفت.</dd></div>
+      <div><dt>بطاقات الفرق</dt><dd>يرسل اللاعبون تشكيلتهم كملف، وتضعها أنت في خانة.</dd></div>
+      <div><dt>إحصاءات أسبوعية وشهرية</dt><dd>ادمج البطولات في ترتيب موسم واحد.</dd></div>
+      <div><dt>النسخ الاحتياطي والاستعادة</dt><dd>يحفظ Android نسخة احتياطية على Google Drive. وعلى iPhone تحفظ ملف نسخة احتياطية.</dd></div>
+      <div><dt>بياناتك وتصاميمك</dt><dd>استورد الفرق من Excel أو CSV، واستخدم خلفياتك الخاصة.</dd></div>
+      <div><dt>تحكّم كامل في التنقيط</dt><dd>إعدادات نقاط جاهزة، ومضاعفات للمباريات، ونقاط مكافأة أو جزاء.</dd></div>
+      <div><dt>تصدير بنقرة واحدة</dt><dd>احفظ أي تصميم بدقة عالية لـ Instagram أو WhatsApp أو Discord.</dd></div>
+      <div><dt>دعم ذو أولوية</dt><dd>تتحدث مع المطوّر مباشرة. والخطط المدفوعة تحصل على الرد أولًا.</dd></div>
+    </dl>
   </div>
 </section>
 
 <!-- CTA -->
 <section class="pad cta" style="padding-top:0">
   <div class="wrap">
-    <div class="cta-card reveal">
+    <div class="cta-card">
       <h2>جرّبه في مباراتك القادمة</h2>
       <p>مجاني للتنزيل. اشترك في Premium أو AI عندما تحتاج إليه.</p>
       <div class="store-badges">
-        <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1752019200" alt="حمّله من App Store" /></a>
-        <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="احصل عليه من Google Play" /></a>
+        <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img src="../../img/badges/app-store.svg" width="120" height="40" alt="حمّله من App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img src="../../img/badges/google-play.svg" width="180" height="53" alt="احصل عليه من Google Play" /></a>
       </div>
     </div>
   </div>
@@ -270,8 +262,6 @@
   const nav = document.getElementById('nav');
   addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 12));
   document.getElementById('burger').addEventListener('click', function () { var open = nav.classList.toggle('open'); this.setAttribute('aria-expanded', open ? 'true' : 'false'); });
-  const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (Math.min(i % 4, 3) * 60) + 'ms'; io.observe(el); });
 </script>
 <script>
   // language switcher dropdown
@@ -286,21 +276,43 @@
 <script>
   // theme toggle (dark default / light)
   (function(){
-    var btn = document.getElementById('themeBtn'); if (!btn) return;
+    var btns = document.querySelectorAll('.theme-btn'); if (!btns.length) return;
     var meta = document.querySelector('meta[name="theme-color"]');
     function sync(){
       var light = document.documentElement.getAttribute('data-theme') === 'light';
-      if (meta) meta.setAttribute('content', light ? '#faf6f5' : '#08080b');
-      btn.setAttribute('aria-pressed', light ? 'true' : 'false');
+      if (meta) meta.setAttribute('content', light ? '#ffffff' : '#08080b');
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', light ? 'true' : 'false'); });
     }
-    btn.addEventListener('click', function(){
+    btns.forEach(function (x) { x.addEventListener('click', function(){
       var r = document.documentElement;
       var light = r.getAttribute('data-theme') === 'light';
       if (light) { r.removeAttribute('data-theme'); } else { r.setAttribute('data-theme', 'light'); }
       try { localStorage.setItem('pc-theme', light ? 'dark' : 'light'); } catch (e) {}
       sync();
-    });
+    }); });
     sync();
+  })();
+</script>
+<script>
+  // phone menu: a full-screen sheet. It locks the page behind it and closes on a link, on Escape,
+  // or when the screen gets wide. On the home page the bar's Download hides while the hero dock shows.
+  (function () {
+    var nav = document.getElementById('nav'), b = document.getElementById('burger'); if (!nav || !b) return;
+    var root = document.documentElement;
+    function set(open) { nav.classList.toggle('open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+    new MutationObserver(function () { root.classList.toggle('nav-locked', nav.classList.contains('open')); }).observe(nav, { attributes: true, attributeFilter: ['class'] });
+    nav.querySelector('.nav-links').addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); b.focus(); } });
+    var wide = matchMedia('(min-width: 941px)');
+    (wide.addEventListener ? wide.addEventListener.bind(wide, 'change') : wide.addListener.bind(wide))(function (m) { if (m.matches) set(false); });
+    var dock = document.querySelector('.hero .dock');
+    if (dock && 'IntersectionObserver' in window) new IntersectionObserver(function (es) { nav.classList.toggle('dock-on', es[0].isIntersecting); }).observe(dock);
+    // on a phone, Download goes straight to that phone's store
+    var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), android = /Android/.test(ua);
+    document.querySelectorAll('[data-store]').forEach(function (a) {
+      if (ios) a.href = 'https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141';
+      else if (android) a.href = 'https://play.google.com/store/apps/details?id=com.pointcalc.global';
+    });
   })();
 </script>
 </body>

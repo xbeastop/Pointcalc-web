@@ -33,9 +33,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../../styles.css" />
+<link rel="stylesheet" href="../../styles.css?v=20261201" />
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../../rtl.css" />
+<link rel="stylesheet" href="../../rtl.css?v=20261201" />
 <link rel="alternate" hreflang="en" href="https://pointcalc.in/privacy/">
 <link rel="alternate" hreflang="ar" href="https://pointcalc.in/ar/privacy/">
 <link rel="alternate" hreflang="tr" href="https://pointcalc.in/tr/privacy/">
@@ -48,25 +48,30 @@
 <nav class="nav" id="nav">
   <div class="wrap nav-inner">
     <a class="brand" lang="en" href="../index.html"><img src="https://pointcalc.in/icon.png" alt="PointCalc" />PointCalc</a>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
       <a href="../features/index.html">المزايا</a><a href="../designs/index.html">التصاميم</a><a href="../guide/index.html">الدليل</a><a href="../index.html#pricing">الأسعار</a><a href="../faq/index.html">الأسئلة الشائعة</a>
+    <span class="nav-space" aria-hidden="true"></span>
     <a class="btn btn-acid nav-cta" href="../index.html#download">تحميل</a>
+    <div class="nav-foot">
+      <div class="nav-langs" role="group" aria-label="اللغة"><a href="../../privacy/index.html" lang="en" hreflang="en">English</a><a class="on" href="../../ar/privacy/index.html" lang="ar" hreflang="ar" dir="rtl">العربية</a><a href="../../tr/privacy/index.html" lang="tr" hreflang="tr">Türkçe</a></div>
+      <button class="theme-btn theme-row" type="button" aria-label="التبديل بين الوضع الداكن والفاتح"><span class="tr-d">داكن</span><span class="tr-l">فاتح</span></button>
+    </div>
     </div>
     <div class="lang" id="langSwitch">
         <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg><span>AR</span><svg class="lang-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="lang-menu" role="menu"><a class="ln" href="../../privacy/index.html" lang="en" hreflang="en"><span class="ln-native">English</span><span class="ln-code">EN</span></a><a class="ln on" href="../../ar/privacy/index.html" lang="ar" hreflang="ar" dir="rtl"><span class="ln-native">العربية</span><span class="ln-code">AR</span></a><a class="ln" href="../../tr/privacy/index.html" lang="tr" hreflang="tr"><span class="ln-native">Türkçe</span><span class="ln-code">TR</span></a></div>
       </div>
     <button class="theme-btn" id="themeBtn" aria-label="تبديل المظهر الفاتح/الداكن"><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button>
-    <button class="nav-burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="btn btn-acid nav-get" href="../index.html#download" data-store>تحميل</a>
+    <button class="nav-burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="navLinks"><span class="nb-open">القائمة</span><span class="nb-close" aria-hidden="true">إغلاق</span></button>
   </div>
 </nav>
 <span id="pc-main" tabindex="-1"></span>
 
 <!-- PAGE HERO -->
 <section class="page-hero">
-  <div class="glow"></div>
   <div class="wrap">
-    <h1>سياسة <span class="em">الخصوصية.</span></h1>
+    <h1>سياسة الخصوصية</h1>
     <p>كيف يجمع PointCalc و PointCalc Studio المعلومات ويستخدمانها ويشاركانها ويحميانها.</p>
     <span class="eff">سارية اعتبارًا من 24 مايو 2026. آخر تحديث 22 نوفمبر 2026</span>
   </div>
@@ -291,8 +296,8 @@
       <h2>أدِر بطولتك القادمة<br />مع PointCalc</h2>
       <p>مجاني للتنزيل على iOS وAndroid.</p>
       <div class="store-badges">
-        <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1752019200" alt="Download on the App Store" /></a>
-        <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" /></a>
+        <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img src="../../img/badges/app-store.svg" width="120" height="40" alt="Download on the App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img src="../../img/badges/google-play.svg" width="180" height="53" alt="Get it on Google Play" /></a>
       </div>
     </div>
   </div>
@@ -344,21 +349,43 @@
 <script>
   // theme toggle (dark default / light)
   (function(){
-    var btn = document.getElementById('themeBtn'); if (!btn) return;
+    var btns = document.querySelectorAll('.theme-btn'); if (!btns.length) return;
     var meta = document.querySelector('meta[name="theme-color"]');
     function sync(){
       var light = document.documentElement.getAttribute('data-theme') === 'light';
-      if (meta) meta.setAttribute('content', light ? '#faf6f5' : '#08080b');
-      btn.setAttribute('aria-pressed', light ? 'true' : 'false');
+      if (meta) meta.setAttribute('content', light ? '#ffffff' : '#08080b');
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', light ? 'true' : 'false'); });
     }
-    btn.addEventListener('click', function(){
+    btns.forEach(function (x) { x.addEventListener('click', function(){
       var r = document.documentElement;
       var light = r.getAttribute('data-theme') === 'light';
       if (light) { r.removeAttribute('data-theme'); } else { r.setAttribute('data-theme', 'light'); }
       try { localStorage.setItem('pc-theme', light ? 'dark' : 'light'); } catch (e) {}
       sync();
-    });
+    }); });
     sync();
+  })();
+</script>
+<script>
+  // phone menu: a full-screen sheet. It locks the page behind it and closes on a link, on Escape,
+  // or when the screen gets wide. On the home page the bar's Download hides while the hero dock shows.
+  (function () {
+    var nav = document.getElementById('nav'), b = document.getElementById('burger'); if (!nav || !b) return;
+    var root = document.documentElement;
+    function set(open) { nav.classList.toggle('open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+    new MutationObserver(function () { root.classList.toggle('nav-locked', nav.classList.contains('open')); }).observe(nav, { attributes: true, attributeFilter: ['class'] });
+    nav.querySelector('.nav-links').addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); b.focus(); } });
+    var wide = matchMedia('(min-width: 941px)');
+    (wide.addEventListener ? wide.addEventListener.bind(wide, 'change') : wide.addListener.bind(wide))(function (m) { if (m.matches) set(false); });
+    var dock = document.querySelector('.hero .dock');
+    if (dock && 'IntersectionObserver' in window) new IntersectionObserver(function (es) { nav.classList.toggle('dock-on', es[0].isIntersecting); }).observe(dock);
+    // on a phone, Download goes straight to that phone's store
+    var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), android = /Android/.test(ua);
+    document.querySelectorAll('[data-store]').forEach(function (a) {
+      if (ios) a.href = 'https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141';
+      else if (android) a.href = 'https://play.google.com/store/apps/details?id=com.pointcalc.global';
+    });
   })();
 </script>
 </body>

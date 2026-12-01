@@ -130,7 +130,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../styles.css" />
+<link rel="stylesheet" href="../styles.css?v=20261201" />
 <link rel="alternate" hreflang="en" href="https://pointcalc.in/">
 <link rel="alternate" hreflang="ar" href="https://pointcalc.in/ar/">
 <link rel="alternate" hreflang="tr" href="https://pointcalc.in/tr/">
@@ -143,98 +143,110 @@
 <nav class="nav" id="nav">
   <div class="wrap nav-inner">
     <a class="brand" lang="en" href="#top"><img src="https://pointcalc.in/icon.png" alt="PointCalc" />PointCalc</a>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
       <a href="#how">Nasıl çalışır</a><a href="features/index.html">Özellikler</a><a href="#studio">Studio</a><a href="designs/index.html">Tasarımlar</a><a href="guide/index.html">Rehber</a><a href="#pricing">Fiyatlar</a><a href="faq/index.html">SSS</a>
+    <span class="nav-space" aria-hidden="true"></span>
     <a class="btn btn-acid nav-cta" href="#download">İndir</a>
+    <div class="nav-foot">
+      <div class="nav-langs" role="group" aria-label="Dil"><a href="../index.html" lang="en" hreflang="en">English</a><a href="../ar/index.html" lang="ar" hreflang="ar" dir="rtl">العربية</a><a class="on" href="index.html" lang="tr" hreflang="tr">Türkçe</a></div>
+      <button class="theme-btn theme-row" type="button" aria-label="Koyu ve açık tema arasında geç"><span class="tr-d">Koyu</span><span class="tr-l">Açık</span></button>
+    </div>
     </div>
     <div class="lang" id="langSwitch">
         <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Dil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg><span>TR</span><svg class="lang-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="lang-menu" role="menu"><a class="ln" href="../index.html" lang="en" hreflang="en"><span class="ln-native">English</span><span class="ln-code">EN</span></a><a class="ln" href="../ar/index.html" lang="ar" hreflang="ar" dir="rtl"><span class="ln-native">العربية</span><span class="ln-code">AR</span></a><a class="ln on" href="index.html" lang="tr" hreflang="tr"><span class="ln-native">Türkçe</span><span class="ln-code">TR</span></a></div>
       </div>
     <button class="theme-btn" id="themeBtn" aria-label="Açık/koyu temayı değiştir"><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button>
-    <button class="nav-burger" id="burger" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="btn btn-acid nav-get" href="#download" data-store>İndir</a>
+    <button class="nav-burger" id="burger" type="button" aria-label="Menü" aria-expanded="false" aria-controls="navLinks"><span class="nb-open">Menü</span><span class="nb-close" aria-hidden="true">Kapat</span></button>
   </div>
 </nav>
 <span id="pc-main" tabindex="-1"></span>
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <h1 class="reveal">Ekranları bırak.<br />Tüm seti<br /><span class="em">anında al.</span></h1>
-      <p class="hero-sub reveal">BGMI, PUBG Mobile ve Free Fire organizatörleri için yapay zekâ turnuva araç seti. Lobi ve sonuç ekranlarını yükle. PointCalc sıralamaları ve killeri okur, sonra senin için puan tablosunu, Warhead'i, en iyi fragçıları, slot listesini, posterleri ve sertifikaları hazırlar.</p>
-      <div class="hero-actions reveal">
-        <div class="store-badges">
-          <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1752019200" alt="App Store'dan indir" /></a>
-          <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play'den edin" /></a>
-        </div>
-      </div>
-      <div class="hero-stats reveal">
-        <div class="st"><b>4.9<span class="star">★</span></b><span>App Store</span></div>
-        <div class="st"><b>4.8<span class="star">★</span></b><span>Google Play</span></div>
-        <div class="st"><b>150K+</b><span>İndirme</span></div>
-        <div class="st"><b>600+</b><span>Yorum</span></div>
-      </div>
+  <div class="hero-light" aria-hidden="true"></div>
+  <div class="wrap hero-row hero-top">
+    <p class="hero-spec">BGMI, PUBG Mobile ve Free Fire organizatörleri için yapay zekâlı puan tablosu (PT) aracı</p>
+    <dl class="hero-score" aria-label="Mağaza puanları ve indirmeler">
+      <div><dt>App Store</dt><dd>4.9</dd></div>
+      <div><dt>Google Play</dt><dd>4.8</dd></div>
+      <div><dt>İndirme</dt><dd>150K+</dd></div>
+    </dl>
+  </div>
+  <div class="hero-stage">
+    <h1 class="hero-word"><span lang="en">PointCalc</span><span class="sr-only">: BGMI, PUBG Mobile ve Free Fire için yapay zekâlı puan tablosu aracı</span></h1>
+    <div class="hero-deck" id="heroDeck" role="group" aria-label="Blue Rock tasarım seti">
+      <button class="deck-card" type="button" data-pos="left"><img src="../designs/templates/premium/warheads/warhead_snax_blue_rock_may.webp" width="960" height="1200" alt="Blue Rock setinden Warhead tasarımı" /></button>
+      <button class="deck-card" type="button" data-pos="right"><img src="../designs/templates/premium/fraggers/fraggers_snax_blue_rock_may.webp" width="960" height="1200" alt="Blue Rock setinden en iyi fragçılar tasarımı" /></button>
+      <button class="deck-card" type="button" data-pos="front" aria-current="true"><img fetchpriority="high" src="../designs/templates/premium/tables/table_snax_blue_rock_may.webp" width="960" height="1200" alt="Blue Rock setinden puan tablosu tasarımı" /></button>
     </div>
-
-    <div class="hero-visual">
-      <figure class="shot s1"><img src="../img/home/in-game-1.webp" alt="BGMI / PUBG Mobile sonuç ekranı" /><figcaption>BGMI / PUBG</figcaption></figure>
-      <figure class="shot s2"><img src="../img/home/in-game-2.webp" alt="Free Fire sonuç ekranı" /><figcaption>Free Fire</figcaption></figure>
-      <p class="hv-cap c1">Ekran görüntülerin</p>
-      <div class="poster p1"><img src="../img/home/warhead-snax-blue-rock-may.webp" alt="Warhead tasarımı" /></div>
-      <div class="poster p2"><img fetchpriority="high" src="../img/home/table-snax-blue-rock-may.webp" alt="Puan tablosu tasarımı" /></div>
-      <div class="poster p3"><img src="../img/home/fraggers-snax-blue-rock-may.webp" alt="En iyi fragçılar tasarımı" /></div>
-      <p class="hv-cap c2">PointCalc'in bunlardan yaptıkları</p>
+  </div>
+  <div class="wrap hero-row hero-bottom">
+    <p class="hero-spec">Puan tablosu, Warhead, fragçılar ve posterler, hepsi ekran görüntülerinden</p>
+    <div class="dock" role="group" aria-label="PointCalc'i edin">
+      <img class="dock-icon" src="../icon.png" width="40" height="40" alt="" />
+      <p class="dock-item"><b>PointCalc</b><span>iPhone ve Android</span></p>
+      <p class="dock-item"><b>Ücretsiz</b><span>Yapay zekâyı 3 gün ücretsiz dene</span></p>
+      <a class="btn btn-acid dock-cta" id="dockCta" href="#download">İndir</a>
     </div>
+    <p class="hero-spec end">xbeastop tarafından Kerala'da yapıldı, Eylül 2021'den beri</p>
   </div>
 </section>
 
 <!-- ============ HOW IT WORKS ============ -->
 <section class="pad" id="how">
   <div class="wrap">
-    <div class="section-head reveal">
-      <h2>Yayına hazır bir sete üç dokunuş</h2>
-      <p>Elektronik tabloya ya da Photoshop'a ihtiyacın yok, ekran görüntülerinden sayı da kopyalamazsın. Görüntüleri yükle, PointCalc tasarımları hazırlasın.</p>
+    <div class="section-head">
+      <h2>Puan tablosunu bir sonraki lobiden önce paylaş</h2>
+      <p>Lobi ve sonuç ekran görüntülerini yükle, hesabı ve görselleri PointCalc yapsın.</p>
     </div>
-    <ol class="how-flow reveal">
+    <ol class="how-flow">
       <li class="hf-step hf-1">
         <figure class="hf-shot"><img decoding="async" src="../img/home/tutorial-62-ai-initial.webp" width="588" height="1280" loading="lazy" alt="Ekran görüntülerini yükle" /></figure>
         <div class="hf-text">
-          <span class="hf-num" aria-hidden="true">1</span>
           <h3>Ekranlarını yükle</h3>
-          <p>BGMI, PUBG Mobile veya Free Fire'dan lobi ve sonuç ekran görüntülerini ekle. PointCalc'in ihtiyacı olan tek şey bu.</p>
+          <p>BGMI, PUBG Mobile veya Free Fire'dan lobi ve sonuç ekranları.</p>
         </div>
       </li>
       <li class="hf-step hf-2">
         <figure class="hf-shot"><img decoding="async" src="../img/home/tutorial-51.webp" width="1206" height="2622" loading="lazy" alt="PointCalc okusun" /></figure>
         <div class="hf-text">
-          <span class="hf-num" aria-hidden="true">2</span>
-          <h3>Yapay zekâ verileri çıkarır</h3>
-          <p>PointCalc sıralamaları ve killeri doğrudan ekranlardan okur, puan tablosunu, Warhead'i ve en iyi fragçıları hesaplar. İstediğin değeri düzenleyebilirsin.</p>
+          <h3><span lang="en">PointCalc</span> bunları okur</h3>
+          <p>Her sıralamayı ve her kill'i okur, istediğin sayıyı değiştirebilirsin.</p>
         </div>
       </li>
       <li class="hf-step hf-3">
         <figure class="hf-shot"><img decoding="async" src="../img/home/tutorial-27.webp" width="1206" height="2622" loading="lazy" alt="Puan tablosu" /></figure>
         <div class="hf-text">
-          <span class="hf-num" aria-hidden="true">3</span>
-          <h3>Tasarımı yayınla</h3>
-          <p>Bir şablon seç, markanı ekle ve dışa aktar. Puan tablosu, Warhead, en iyi fragçılar, slot listesi, takım posterleri ve sertifikalar hazır gelir.</p>
+          <h3>Görselleri paylaş</h3>
+          <p>Bir tasarım seç, logonu ekle ve paylaş.</p>
         </div>
       </li>
     </ol>
-    <p class="how-more reveal">Tüm adımları görmek ister misin? <a href="guide/index.html">Rehberi oku</a></p>
+    <div class="ai-check">
+      <div class="ai-check-copy">
+        <h3>Yapay zekâ bir takımı yanlış okursa?</h3>
+        <p>Sana söyler. Eşleştiremediği her şey işaretlenir, sen de takımlar tabloyu görmeden düzeltirsin.</p>
+      </div>
+      <ul class="ai-check-list">
+        <li><img decoding="async" loading="lazy" src="../img/home/ai-no-team.webp" width="720" height="478" alt="No team found olarak işaretlenmiş bir sonuç ekranı, güncellemek için dokun" /><p><b>No team found.</b> Açık slotlardan doğru takımı seç.</p></li>
+        <li><img decoding="async" loading="lazy" src="../img/home/ai-fix-kills.webp" width="720" height="442" alt="Bir takımın oyuncuları, kill sayıları ve sayıyı düzeltme kutusu" /><p><b>Kill sayısı yanlış mı?</b> Ekran görüntüsüne bak ve sayıyı düzelt.</p></li>
+        <li><img decoding="async" loading="lazy" src="../img/home/ai-missing-team.webp" width="720" height="478" alt="Missing team olarak işaretlenmiş bir slot, slot 25'e takım eklemek için dokun" /><p><b>Missing team.</b> Ekle, slot numarası zaten dolu.</p></li>
+      </ul>
+    </div>
+    <p class="how-more">Tüm adımları görmek ister misin? <a href="guide/index.html">Rehberi oku</a></p>
   </div>
 </section>
 
 <!-- ============ DESIGNS / TEMPLATE VAULT ============ -->
 <section class="pad vault" id="designs">
   <div class="wrap">
-    <div class="section-head center reveal" style="margin-bottom:0;">
+    <div class="section-head center" style="margin-bottom:0;">
       <h2 class="sr-only">Başlamak için 190+ şablon</h2>
     </div>
   </div>
-  <div class="vault-big reveal" aria-hidden="true"><span class="fill">190+</span> tasarım</div>
+  <div class="vault-big" aria-hidden="true"><span class="fill">190+</span> tasarım</div>
   <div class="vault-rows">
     <div class="vault-mqrow">
       <div class="vault-track">
@@ -257,44 +269,44 @@
       </div>
     </div>
   </div>
-  <div class="designs-more reveal">
-    <a class="btn btn-acid" href="designs/index.html">190+ şablonun tümüne göz at</a>
-    <p class="vault-note">Bazı paketler ücretsiz. Her ay yeni premium tasarımlar çıkıyor.</p>
+  <div class="designs-more">
+    <a class="btn btn-acid" href="designs/index.html">190+ tasarımın hepsini gör</a>
+    <p class="vault-note">47'si ücretsiz ve her ay yeni premium setler çıkıyor.</p>
   </div>
 </section>
 
 <!-- ============ FEATURES ============ -->
 <section class="pad" id="features">
   <div class="wrap">
-    <div class="kit-top reveal">
+    <div class="kit-top">
       <div class="section-head">
-        <h2>PointCalc'in senin için hazırladıkları</h2>
-        <p>Scrim, lig ya da şampiyona için tüm tasarımlar, tek uygulamadan.</p>
+        <h2>Bir maç gününün ihtiyaç duyduğu her görsel</h2>
+        <p>Lobiden önceki slot listesinden finalden sonraki sertifikalara.</p>
       </div>
       <div class="kit-source">
         <div class="ks-shots"><img decoding="async" src="../img/home/in-game-1.webp" alt="Oyun içi lobi ekranı" loading="lazy" /><img decoding="async" src="../img/home/in-game-2.webp" alt="Oyun içi sonuç ekranı" loading="lazy" /></div>
         <div>
-          <h3>Yapay zekâ ile ekran görüntüsü okuma</h3>
-          <p>BGMI, PUBG Mobile veya Free Fire lobi ve sonuç ekranlarını yükle. PointCalc sıralamaları ve killeri okur. Puan tablosu, Warhead, en iyi fragçılar, slot listesi, posterler ve sertifikalar aynı yüklemelerden çıkar.</p>
+          <h3>Tek yükleme hepsini doldurur</h3>
+          <p>Aşağıdaki her tasarım aynı lobi ve sonuç ekran görüntülerinden dolar.</p>
         </div>
       </div>
     </div>
     <div class="kit-shelf">
       <figure class="ki ki-2">
         <div class="ki-art"><img decoding="async" src="../img/home/slotlist-jordan-november.webp" alt="Slot listesi tasarımı" loading="lazy" /><img decoding="async" src="../img/home/poster-jordan-november.webp" alt="Takım posteri tasarımı" loading="lazy" /></div>
-        <figcaption><span class="ki-when">Lobiden önce</span><h3>Slot listesi ve takım posterleri</h3><p>Takımlarını, oyuncularını ve logolarını bir kez ekle. PointCalc bunlardan bir slot listesi ve her takım için bir poster hazırlar.</p></figcaption>
+        <figcaption><h3>Slot listesi ve takım posterleri</h3><p>Takımları bir kez ekle, slot listesi ve her takım için bir poster al.</p></figcaption>
       </figure>
       <figure class="ki ki-big">
         <div class="ki-art"><img decoding="async" src="../img/home/table-blaze-feb-2026.webp" alt="PointCalc'te yapılmış bir puan tablosu" loading="lazy" /></div>
-        <figcaption><span class="ki-when">Her maçtan sonra</span><h3>Günlük puan tabloları</h3><p>Her maçtan sonra güncel sıralamayı paylaş. Puan tablosu ve Warhead tüm sezon boyunca aynı görünümde kalır.</p></figcaption>
+        <figcaption><h3>Günlük puan tabloları</h3><p>Her maçtan sonra güncel sıralama, bütün sezon aynı görünümle.</p></figcaption>
       </figure>
       <figure class="ki ki-2">
         <div class="ki-art"><img decoding="async" src="../img/home/warhead-snax-ff-jan-2026.webp" alt="Warhead tasarımı" loading="lazy" /><img decoding="async" src="../img/home/fraggers-snax-ff-jan-2026.webp" alt="En iyi fragçılar tasarımı" loading="lazy" /></div>
-        <figcaption><span class="ki-when ki-same" aria-hidden="true">&#8203;</span><h3>En iyi fragçılar ve Warhead</h3><p>Maç verilerinden sıralanır, böylece her lobinin MVP'si senin renklerinde bir istatistik kartı alır.</p></figcaption>
+        <figcaption><h3>En iyi fragçılar ve Warhead</h3><p>Her lobinin MVP'si senin renklerinde bir istatistik kartı alır.</p></figcaption>
       </figure>
       <figure class="ki">
         <div class="ki-art"><img decoding="async" src="../img/home/certificate-snax-october.webp" alt="Kazanan sertifikası tasarımı" loading="lazy" /></div>
-        <figcaption><span class="ki-when">Final günü</span><h3>Kazanan sertifikaları</h3><p>Ücretsiz ve premium sertifika şablonları. Her kazananın sıralaması, killeri ve puanı otomatik dolar.</p></figcaption>
+        <figcaption><h3>Kazanan sertifikaları</h3><p>Her kazananın sırası, kill'leri ve puanlarıyla doldurulur.</p></figcaption>
       </figure>
     </div>
   </div>
@@ -303,16 +315,16 @@
 <!-- ============ FOUNDER ============ -->
 <section class="founder pad" id="founder">
   <div class="wrap founder-grid">
-    <div class="founder-img reveal">
+    <div class="founder-img">
       <img decoding="async" loading="lazy" src="../img/home/profile.webp" alt="Amal Manoj (xbeastop), PointCalc'in kurucusu" />
     </div>
-    <div class="reveal">
-      <h2>xbeastop ile tanış</h2>
+    <div>
+      <h2>Kerala'da xbeastop tarafından yapıldı</h2>
       <p class="lead">PUBG scrim'leri düzenlemiş tek bir geliştirici yapıyor.</p>
-      <p>PointCalc'e Eylül 2021'de başladım. Arkadaşlarımla scrim düzenleyen bir PUBG oyuncusuydum ve turnuva gününün en kötü kısmı maçlardan sonra gelirdi: saatlerce elle puan hesabı, sonra sonuç görselleri için Photoshop'ta saatler daha.</p>
+      <p>2021'de PUBG scrim'leri düzenliyordum ve her maçtan sonra puanlara ve Photoshop'a saatler harcıyordum, ben de bunu yapan bir uygulama yaptım.</p>
       <div class="more" id="founderMore">
-        <p>O zamanlar sadece C bilen bir BCA öğrencisiydim. 14 saatlik bir Android eğitimi izledim, ertesi gün yazmaya başladım ve bir hafta içinde çalışan bir prototipim vardı. Sonra daha iyi bir fikir geldi: her organizasyon için ayrı bir şey yapmak yerine, her organizatörün kendi şekilde ayarlayabileceği tek bir uygulama yapmak.</p>
-        <p>Bugünlerde gündüzleri Kochi'deki Wrench Solutions'ta Android geliştiricisiyim ve PointCalc hâlâ yan projem. Artık yapay zekâ ile ekran okuma, bir iOS sürümü, takım kayıt bağlantıları ve topluluktaki tasarımcılar için PointCalc Studio var.</p>
+        <p>Sadece C bilen bir BCA öğrencisiydim. 14 saatlik tek bir Android eğitiminden sonra bir hafta içinde prototipim hazırdı, sonra her organizatörün kendi tarzında kurabileceği tek bir uygulama yapmaya karar verdim.</p>
+        <p>Bugün Kochi'de Wrench Solutions'ta Android geliştiricisiyim ve PointCalc hâlâ yan projem.</p>
       </div>
       <button class="toggle" id="founderToggle">Daha fazla oku</button>
       <div class="socials">
@@ -326,25 +338,24 @@
 <!-- ============ TEAM REGISTRATION ============ -->
 <section class="pad" id="registration">
   <div class="wrap">
-    <div class="section-head reveal">
+    <div class="section-head">
       <h2>Takımlar tek bir<br />bağlantıyla kaydolur.</h2>
-      <p>Tek bir bağlantı paylaş, kaptanlar takımlarını ve oyuncularını tarayıcıdan doldursun. Böylece isimleri WhatsApp'tan kopyalamazsın. Her takımı uygulamada kontrol edip onaylarsın.</p>
+      <p>WhatsApp'tan takım adı kopyalamaya son. Kaptanlar bir form doldurur, sen de uygulamada onaylarsın.</p>
     </div>
     <ol class="reg-flow">
-      <li class="reveal"><img decoding="async" class="reg-shot" src="../img/home/registration-setup.webp" alt="PointCalc'teki Açık kayıt ekranı" width="720" height="1360" loading="lazy" /><h3>Bağlantını paylaş</h3><p>Turnuva oluştururken Açık kayıt (Open registration) seçeneğini seç, WhatsApp numaranı ve maç saatini ekle, sonra yayınla.</p></li>
-      <li class="reveal"><img decoding="async" class="reg-shot" src="../img/home/registration-captain-page.webp" alt="Kaptanın tarayıcıda gördüğü kayıt sayfası" width="720" height="1360" loading="lazy" /><h3>Kaptanlar kaydolur</h3><p>Bağlantıyı herhangi bir tarayıcıda açarlar. Uygulamaya ya da hesaba gerek yok.</p></li>
-      <li class="reveal"><img decoding="async" class="reg-shot" src="../img/home/registration-pending.webp" alt="PointCalc'te onay bekleyen takımlar" width="720" height="1360" loading="lazy" /><h3>Sen onaylarsın</h3><p>Her yeni takım için bildirim alırsın. Kanıtlarına bak, sonra onayla ya da düzeltebilecekleri bir nedenle reddet.</p></li>
-      <li class="reveal"><img decoding="async" class="reg-shot" src="../img/home/registration-message.webp" alt="Her kaptan için hazır mesajlı gruplar" width="720" height="1360" loading="lazy" /><h3>Grupları oluştur</h3><p>Onaylanan takımlar slotları sırayla doldurur. Onları gruplara böl, her grup puanlamaya hazır bir turnuva olur.</p></li>
+      <li><img decoding="async" class="reg-shot" src="../img/home/registration-setup.webp" alt="PointCalc'teki Açık kayıt ekranı" width="720" height="1360" loading="lazy" /><h3>Bağlantını paylaş</h3><p>Açık kaydı (Open registration) aç ve bağlantıyı gruplarında paylaş.</p></li>
+      <li><img decoding="async" class="reg-shot" src="../img/home/registration-captain-page.webp" alt="Kaptanın tarayıcıda gördüğü kayıt sayfası" width="720" height="1360" loading="lazy" /><h3>Kaptanlar kaydolur</h3><p>Herhangi bir tarayıcıdan, uygulama ya da hesap olmadan kaydolurlar.</p></li>
+      <li><img decoding="async" class="reg-shot" src="../img/home/registration-pending.webp" alt="PointCalc'te onay bekleyen takımlar" width="720" height="1360" loading="lazy" /><h3>Sen onaylarsın</h3><p>Her takımın kanıtını kontrol et, sonra onayla ya da reddet.</p></li>
+      <li><img decoding="async" class="reg-shot" src="../img/home/registration-message.webp" alt="Her kaptan için hazır mesajlı gruplar" width="720" height="1360" loading="lazy" /><h3>Grupları oluştur</h3><p>Onaylanan takımları gruplara ayır, her biri puanlamaya hazır.</p></li>
     </ol>
-    <div class="reg-extra reveal">
+    <div class="reg-extra">
       <div>
         <h3>Bunlar da var</h3>
         <ul>
-          <li><span class="ck" aria-hidden="true"></span>Instagram takibi, oyun içi ID veya ödeme ekran görüntüsü gibi katılım görevleri</li>
-          <li><span class="ck" aria-hidden="true"></span>Takımları slotlar arasında sürükle ya da kendin takım ekle</li>
-          <li><span class="ck" aria-hidden="true"></span>Her kaptana, slotu önceden yazılmış bir WhatsApp mesajı gönder</li>
-          <li><span class="ck" aria-hidden="true"></span>Sayfada senin logon, ödül havuzun, kuralların ve renklerin</li>
-          <li><span class="ck" aria-hidden="true"></span>Kayıtları duraklat, duyuru paylaş ya da takım listesini dışa aktar</li>
+          <li><span class="ck" aria-hidden="true"></span>Instagram takibi ya da ödeme ekran görüntüsü gibi katılım görevleri</li>
+          <li><span class="ck" aria-hidden="true"></span>Takımları slotlar arasında sürükle</li>
+          <li><span class="ck" aria-hidden="true"></span>Her kaptana slotunu WhatsApp'tan gönder</li>
+          <li><span class="ck" aria-hidden="true"></span>Logon, ödül havuzun ve kuralların sayfada</li>
         </ul>
       </div>
       <div class="reg-actions">
@@ -352,30 +363,30 @@
         <a class="btn btn-ghost" href="guide/index.html#chap-9">Rehberi oku</a>
       </div>
     </div>
-    <p class="reg-plan reveal">Kayıt, Premium ile etkinlik başına 50 takıma kadar gelir. Organizatör Paketi, Premium + AI ve AI Team bu sınırı 1000 takıma çıkarır, takım logosu ve ekran görüntüsü kanıtı da ekler.</p>
+    <p class="reg-plan">Premium'da etkinlik başına 50 takıma kadar, daha büyük planlarda 1000'e kadar.</p>
   </div>
 </section>
 
 <!-- ============ POINTCALC STUDIO ============ -->
 <section class="pad studio" id="studio">
   <div class="wrap">
-    <div class="studio-head reveal">
+    <div class="studio-head">
       <div class="section-head">
         <div class="studio-lockup"><img decoding="async" loading="lazy" src="../img/home/studio-icon.webp" alt="" width="52" height="52" /><span>PointCalc Studio</span></div>
         <h2>Her sonuçta<br />kendi tasarımın.</h2>
-        <p>Organizasyonunun zaten bir tarzı var. Studio tabloyu, isimleri ve logoları kendi görselinin üzerine yerleştirir; adminlerinin paylaştığı her sonuç o tasarımla çıkar.</p>
+        <p>Organizasyonunun kendi görselini, tüm admin ekibinin sonuç paylaşabileceği bir tasarıma dönüştür.</p>
       </div>
       <div class="studio-get">
         <div class="store-badges">
-            <a href="https://apps.apple.com/in/app/pointcalc-studio/id6808275729"><img decoding="async" loading="lazy" src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1757030400" alt="PointCalc Studio'yu App Store'dan indir" /></a>
-            <a href="https://play.google.com/store/apps/details?id=com.pointcalc.studio"><img decoding="async" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="PointCalc Studio'yu Google Play'den edin" /></a>
+            <a href="https://apps.apple.com/in/app/pointcalc-studio/id6808275729"><img decoding="async" loading="lazy" src="../img/badges/app-store.svg" width="120" height="40" alt="PointCalc Studio'yu App Store'dan indir" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.pointcalc.studio"><img decoding="async" loading="lazy" src="../img/badges/google-play.svg" width="180" height="53" alt="PointCalc Studio'yu Google Play'den edin" /></a>
           </div>
         <p class="studio-note">İndirmesi ücretsiz. Bir tasarımı yayınladığında ödersin.</p>
       </div>
     </div>
     <div class="studio-flow">
       <div class="sf-side sf-studio">
-        <p class="sf-where">Studio'da</p>
+        <h3 class="sf-where">PointCalc Studio'da</h3>
         <div class="sf-body">
           <div class="sf-compare">
             <img decoding="async" class="sf-a" src="../img/home/studio-editor-before.webp" alt="PointCalc Studio'da yeni açılmış bir Free Fire posteri, takım slotları henüz yerleştirilmemiş" width="640" height="1300" loading="lazy" />
@@ -386,27 +397,27 @@
             <input type="range" min="0" max="100" value="50" aria-label="Düzeni algılamadan önceki ve sonraki posteri karşılaştırmak için sürükle" />
           </div>
           <ol class="sf-steps">
-            <li><b>Görselini aç</b><span>Kendi posterinden veya arka planından başla: JPG, PNG ya da WebP.</span></li>
-            <li><b>Düzeni algıla'ya dokun</b><span>Studio görselindeki tablo satırlarını ya da logo kutularını bulur ve her şeyi yerine koyar. Taşımak istediğin her şeyi sürükle.</span></li>
+            <li><b>Görselini aç</b><span>Kendi posterin ya da arka planın, JPG, PNG veya WebP olarak.</span></li>
+            <li><b>Düzeni algıla'ya dokun</b><span>Studio satırları ve logo kutularını bulur, her şeyi yerine koyar.</span></li>
           </ol>
         </div>
       </div>
       <div class="sf-side sf-app">
-        <p class="sf-where">PointCalc'te</p>
+        <h3 class="sf-where">Sonra PointCalc'te</h3>
         <figure class="sf-result"><img decoding="async" src="../img/home/poster-blaze-feb-2026.webp" alt="Aynı görsel, PointCalc'te bitmiş bir takım posteri olarak" width="960" height="1200" loading="lazy" /></figure>
         <ol class="sf-steps">
-          <li><b>Bağlantıyı paylaş</b><span>Adminlerin onu PointCalc'te bir kez açar. Ondan sonra tasarım onların uygulamasında olur.</span></li>
+          <li><b>Bağlantıyı paylaş</b><span>Adminler bir kez açar, tasarım uygulamalarında kalır.</span></li>
         </ol>
       </div>
     </div>
     <div class="studio-more">
       <ul class="studio-details">
-        <li class="reveal"><b>Altı tasarımın hepsi</b>Puan tablosu, Warhead, fragçılar, slot listesi, takım posteri ve sertifika.</li>
-        <li class="reveal"><b>Kendi fontların ve renklerin</b>Yaklaşık 25 font hazır gelir ya da kendi TTF veya OTF fontunu ekle. Renkleri doğrudan görselinden seç.</li>
-        <li class="reveal"><b>Yayınlamadan önce kontrol et</b>Örnek verilerle ya da kendi turnuvalarından biriyle önizle.</li>
-        <li class="reveal"><b>Düzenlemeden sonra aynı bağlantı</b>Bir hatayı sonra düzelt. İçe aktaranlar bağlantıyı tekrar açınca güncellemeyi alır.</li>
+        <li><b>Altı tasarımın hepsi</b>Tablo, Warhead, fragçılar, slot listesi, poster ve sertifika.</li>
+        <li><b>Fontların ve renklerin</b>Yaklaşık 25 hazır font var ya da kendininkini ekle. Renkleri görselinden seç.</li>
+        <li><b>Yayınlamadan önce kontrol et</b>Örnek verilerle ya da turnuvalarından biriyle önizle.</li>
+        <li><b>Düzenlemeden sonra aynı bağlantı</b>Sonra düzelt, bağlantıyı yeniden açanlar güncellemeyi alır.</li>
       </ul>
-      <div class="studio-prices reveal">
+      <div class="studio-prices">
         <h3>Fiyatı ne kadar</h3>
         <dl>
           <div><dt>Bir tasarım</dt><dd>₹79</dd></div>
@@ -415,7 +426,7 @@
           <div><dt>Kendi fontun, tasarım başına</dt><dd dir="ltr">+₹20</dd></div>
           <div><dt>Studio Pro<small>İstediğin kadar tasarım</small></dt><dd>Aylık ₹499</dd></div>
         </dl>
-        <p>Bir tasarımı satın alırsan bağlantısı hiç durmaz. Studio Pro ile yaptığın bağlantılar plan bitince çalışmaz. Fiyatlar Google Play'e aittir.</p>
+        <p>Satın aldığın tasarımların bağlantıları hiç sona ermez. Studio Pro bağlantıları plan bitince durur. Fiyatlar Google Play'den.</p>
       </div>
     </div>
   </div>
@@ -425,9 +436,9 @@
 <!-- ============ PRICING ============ -->
 <section class="pad" id="pricing">
   <div class="wrap">
-    <div class="section-head center reveal">
-      <h2>Ücretsiz başla. Daha fazlası gerekince öde.</h2>
-      <p>PointCalc'i kullanmak ücretsiz. Premium tasarımlar, daha fazla takım kaydı ya da ekran görüntülerini okuyan yapay zekâ için planını yükselt.</p>
+    <div class="section-head center">
+      <h2>Ücretsiz başla, yalnızca eklediğin için öde</h2>
+      <p>Premium tasarımlar, daha büyük kayıtlar ya da ekran görüntülerini okuyan yapay zekâ için yükselt.</p>
       <div class="price-toggle" id="priceToggle">
         <button data-i="0">Haftalık</button>
         <button data-i="1" class="on">Aylık</button>
@@ -438,82 +449,75 @@
     <div class="ladder">
       <div class="rung">
         <div class="r-name"><span class="pname">Ücretsiz</span></div>
-        <p class="r-free">İndirmesi ücretsiz. Temel özellikler abonelik olmadan çalışır ve bazı tasarım paketleri ücretsizdir.</p>
+        <p class="r-free">Elle giriş, temel özellikler ve ücretsiz tasarımlar.</p>
         <div class="r-price"><div class="pprice">₹0</div></div>
         <a class="btn btn-ghost" href="#download">İndir</a>
       </div>
       <div class="rung">
-        <div class="r-name"><span class="pname" lang="en">Premium</span></div>
+        <div class="r-name"><span class="pname" lang="en">Premium</span><span class="r-for">Elle girdiğin haftalık scrim'ler</span></div>
         <ul>
-          <li><span class="ck" aria-hidden="true"></span>Sınırsız puan tablosu, Warhead ve poster</li>
-          <li><span class="ck" aria-hidden="true"></span>Premium tasarım şablonları</li>
-          <li><span class="ck" aria-hidden="true"></span>Slot listesi, en iyi fragçılar ve sertifikalar</li>
-          <li><span class="ck" aria-hidden="true"></span>Etkinlik başına 50 takıma kadar takım kaydı</li>
+          <li><span class="ck" aria-hidden="true"></span>Sınırsız tablo, Warhead ve poster</li>
+          <li><span class="ck" aria-hidden="true"></span>Tüm premium tasarımlar</li>
+          <li><span class="ck" aria-hidden="true"></span>Slot listesi, fragçılar ve sertifikalar</li>
+          <li><span class="ck" aria-hidden="true"></span>50 takıma kadar kayıt</li>
           <li><span class="ck" aria-hidden="true"></span>Reklam yok</li>
         </ul>
         <div class="r-price"><div class="pprice"><span data-price="premium">₹69</span> <span class="per" data-per="">/ay</span></div></div>
         <a class="btn btn-ghost" href="#download"><span lang="en">Premium</span> Al</a>
       </div>
       <div class="rung">
-        <div class="r-name"><span class="pname">Organizatör Paketi</span></div>
+        <div class="r-name"><span class="pname">Organizatör Paketi</span><span class="r-for">50'den fazla takımlı açık turnuvalar</span></div>
         <ul>
           <li><span class="ck" aria-hidden="true"></span>Premium'daki her şey</li>
           <li><span class="ck" aria-hidden="true"></span>Etkinlik başına 1000 takıma kadar</li>
-          <li><span class="ck" aria-hidden="true"></span>Kayıt formunda takım logoları</li>
-          <li><span class="ck" aria-hidden="true"></span>Katılım görevleri için ekran görüntüsü kanıtı</li>
+          <li><span class="ck" aria-hidden="true"></span>Takım logoları ve ekran görüntüsü kanıtı</li>
         </ul>
         <div class="r-price"><div class="pprice"><span data-price="org">₹200</span> <span class="per" data-per="">/ay</span></div></div>
         <a class="btn btn-ghost" href="#download">Organizatör Paketi Al</a>
       </div>
       <div class="rung feature">
-        <div class="r-name"><span class="pname" lang="en">Premium + AI</span><span class="ribbon">Önerimiz</span></div>
+        <div class="r-name"><span class="pname" lang="en">Premium + AI</span><span class="r-for">Ekran görüntülerini yapay zekânın okumasını istediğinde</span><span class="pick">Önerimiz</span></div>
         <ul>
           <li><span class="ck" aria-hidden="true"></span>Organizatör Paketi'ndeki her şey</li>
-          <li><span class="ck" aria-hidden="true"></span><span>BGMI, PUBG Mobile ve Free Fire <b>ekran görüntülerini yapay zekâ okur</b></span></li>
-          <li><span class="ck" aria-hidden="true"></span>Puan tablosu, Warhead ve en iyi fragçılar kendiliğinden dolar</li>
+          <li><span class="ck" aria-hidden="true"></span><span><b>Ekran görüntülerini yapay zekâ okur</b></span></li>
+          <li><span class="ck" aria-hidden="true"></span>Tablolar, Warhead ve fragçılar kendiliğinden dolar</li>
           <li><span class="ck" aria-hidden="true"></span>Bütün bir maçı tek seferde yükle</li>
-          <li><span class="ck" aria-hidden="true"></span>Yeni yapay zekâ özelliklerine ilk erişim</li>
         </ul>
         <div class="r-price"><div class="pprice"><span data-price="ai">₹350</span> <span class="per" data-per="">/ay</span></div></div>
         <a class="btn btn-acid" href="#download"><span lang="en">Premium + AI</span> Al</a>
       </div>
       <div class="rung">
-        <div class="r-name"><span class="pname">AI Team</span></div>
+        <div class="r-name"><span class="pname">AI Team</span><span class="r-for">5 telefona kadar bir admin ekibi</span></div>
         <ul>
           <li><span class="ck" aria-hidden="true"></span>Premium + AI'daki her şey</li>
-          <li><span class="ck" aria-hidden="true"></span>Tek hesap, en fazla 5 cihazda</li>
-          <li><span class="ck" aria-hidden="true"></span>Tüm admin ekibin yapay zekâ ile hesaplar</li>
+          <li><span class="ck" aria-hidden="true"></span>5 telefona kadar tek hesap</li>
         </ul>
         <div class="r-price"><div class="pprice"><span data-price="team">₹500</span> <span class="per" data-per="">/ay</span></div><p class="pshare">5 kişi paylaşınca kişi başı <span data-price="each">₹100</span></p></div>
         <a class="btn btn-ghost" href="#download"><span lang="en">AI Team</span> Al</a>
       </div>
     </div>
-    <p class="price-note">Yeni kullanıcılar aylık ve daha uzun planlarda 3 günlük ücretsiz deneme alır. Fiyatlar INR cinsinden, mağaza ödeme sırasında kendi para birimine çevirir.</p>
+    <p class="price-note">Yeni kullanıcılar aylık ve daha uzun planlarda 3 gün ücretsiz alır. Fiyatlar INR cinsindendir, mağaza ödeme sırasında çevirir.</p>
   </div>
 </section>
 
 <!-- ============ TESTIMONIALS ============ -->
 <section class="pad" id="reviews">
   <div class="wrap">
-    <div class="section-head reveal">
-      <h2>Organizatör yorumları</h2>
-      <p>Google Play ve App Store'dan.</p>
+    <div class="section-head">
+      <h2>Organizatörlerin Google Play'de yazdıkları</h2>
     </div>
     <div class="quotes">
-      <div class="quote q1 reveal">
-        <span class="stars">★★★★★</span>
+      <div class="quote q1">
         <p>“Kesinlikle kullandığım en iyi uygulamalardan biri. Arayüz temiz, akıcı ve çok profesyonel. Müşteri desteği hızlı, yardımcı ve gerçekten dünya standartlarında.”</p>
-        <div class="who"><span class="av">B</span><div><b>Babul Behera</b><span>Google Play yorumu</span></div></div>
+        <div class="who"><span class="av">B</span><div><b>Babul Behera</b><span>Google Play'de 5 yıldız</span></div></div>
       </div>
-      <div class="quote q2 reveal">
-        <span class="stars">★★★★★</span>
+      <div class="quote q2">
         <p>“Kullanıcı dostu ve tasarımları içe aktarmak için de en iyi destek. Scrim'lerimi yürütmek için ihtiyacım olan her şey tek bir yerde, her maç gününden sonra bana saatler kazandırıyor.”</p>
-        <div class="who"><span class="av">S</span><div><b>Sakeena Basheer</b><span>Google Play yorumu</span></div></div>
+        <div class="who"><span class="av">S</span><div><b>Sakeena Basheer</b><span>Google Play'de 5 yıldız</span></div></div>
       </div>
-      <div class="quote q3 reveal">
-        <span class="stars">★★★★★</span>
+      <div class="quote q3">
         <p>“Turnuva veya scrim düzenleyen takımlar için çok faydalı bir uygulama. Öğrenmesi kolay, sonuçlar profesyonel görünüyor. Etkinlik düzenleyen her topluluğa şiddetle tavsiye edilir.”</p>
-        <div class="who"><span class="av">A</span><div><b>Adhi (Gamer FF)</b><span>Google Play yorumu</span></div></div>
+        <div class="who"><span class="av">A</span><div><b>Adhi (Gamer FF)</b><span>Google Play'de 5 yıldız</span></div></div>
       </div>
     </div>
   </div>
@@ -523,37 +527,49 @@
 <!-- ============ FAQ ============ -->
 <section class="pad" id="faq">
   <div class="wrap">
-    <div class="section-head center reveal">
-      <h2>Sık sorulan sorular</h2>
+    <div class="section-head center">
+      <h2>İndirmeden önce sorular</h2>
     </div>
     <div class="faq-list" id="faqList">
       <div class="faq-item open">
         <button class="faq-q">PointCalc hangi oyunları destekler?<span class="ic">+</span></button>
-        <div class="faq-a"><p>PointCalc, BGMI, PUBG Mobile ve Free Fire'ı destekler. Lobi ve sonuç ekranlarını yükle, PointCalc bunlardan puan tablosunu, Warhead'i, en iyi fragçıları, slot listesini, takım posterlerini ve sertifikaları hazırlar.</p></div>
+        <div class="faq-a"><p>BGMI, PUBG Mobile ve Free Fire. Yapay zekâ üçünün de lobi ve sonuç ekranlarını okur.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Yapay zekâ ile ekran görüntüsü okuma nasıl çalışır?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Bir maçın lobi ve sonuç ekranlarını yükle. PointCalc'in yapay zekâsı sıralamaları, killeri ve oyuncu istatistiklerini görüntülerden okur ve her şeyi doldurur. Yayınlamadan önce istediğin değeri kontrol edip düzenleyebilirsin.</p></div>
+        <div class="faq-a"><p>Bir maçın lobi ve sonuç ekranlarını yükle. Yapay zekâ sıralamaları, kill'leri ve oyuncu istatistiklerini okur; yayınlamadan önce her şeyi düzenleyebilirsin.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Yapay zekâ bir şeyi yanlış okursa?<span class="ic">+</span></button>
+        <div class="faq-a"><p>Eşleştiremediği her şeyi işaretler, sen de yayınlamadan önce düzeltirsin. En iyi sonucu net, kırpılmamış ve oyun dili İngilizce olan ekran görüntüleri verir.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Eşitlikler nasıl bozulur?<span class="ic">+</span></button>
+        <div class="faq-a"><p>Varsayılan olarak sıralamaya göre. Kuralların kill'e göreyse, puan tablosunun sıralama tercihini Kills yap.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">İnternetsiz çalışır mı?<span class="ic">+</span></button>
+        <div class="faq-a"><p>Hesaplama, elle giriş ve dışa aktarma çevrimdışı çalışır. Yapay zekâ ve takım kayıtları internet ister.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">PointCalc ücretsiz mi?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Evet. Uygulamayı indirmek ücretsiz ve temel özellikler abonelik olmadan çalışır. Ücretli planlar Premium için haftalık ₹30, Premium + AI için haftalık ₹150'den başlar.</p>
+        <div class="faq-a"><p>Evet, temel özellikler ücretsiz. Ücretli planlar haftalık ₹30'dan, Premium + AI haftalık ₹150'den başlar.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Takımlar kendileri kaydolabilir mi?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Evet. Turnuva oluştururken Açık kayıt (Open registration) seçeneğini seç ve bağlantıyı paylaş. Kaptanlar takımlarını ve oyuncularını uygulama ya da hesap olmadan tarayıcıda doldurur. Her takımı PointCalc'te sen onaylarsın, onaylanan takımlar slotlarını doldurur.</p></div>
+        <div class="faq-a"><p>Evet. Kayıt bağlantını paylaş, kaptanlar tarayıcıdan kaydolur, sen de her takımı onaylarsın.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">PointCalc Studio nedir?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Studio, tasarım yapanlar için ikinci bir uygulama. Kendi görselini açar, tabloyu, yazıları ve logoları yerleştirir ve bağlantı olarak paylaşırsın. Bu bağlantıyı PointCalc'te açan herkes tasarımını alır ve sonuçları onunla paylaşabilir. Sadece turnuva düzenliyor ve hazır şablonları kullanıyorsan Studio'ya ihtiyacın yok.</p></div>
+        <div class="faq-a"><p>Tasarımcılar için ikinci bir uygulama. Kendi görselini bir tasarıma dönüştür ve PointCalc'e aktarılan bir bağlantı olarak paylaş. Hazır tasarımlar yetiyorsa gerekmez.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Studio'nun fiyatı nasıl?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Studio'yu indirmek ücretsiz, yayınladığında ödersin. Bir tasarım ₹79 (sertifika ya da en iyi takım bloklu tablo için ₹200) ve ücretini yalnızca bir kez ödersin. Studio Pro aylık ₹499 ile istediğin kadar tasarım sunar, ama onunla yaptığın bağlantılar plan bitince çalışmaz.</p></div>
+        <div class="faq-a"><p>İndirmesi ücretsiz. Bir tasarım ₹79, tek seferlik (sertifikalar ve en iyi takım tabloları ₹200). Studio Pro aylık ₹499 ve bağlantıları plan bitince durur.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Tasarımları kendi markamla özelleştirebilir miyim?<span class="ic">+</span></button>
-        <div class="faq-a"><p>Evet. Renkleri ayarlayabilir, arka plan görüntüsünü değiştirebilir ve ihtiyacın kadar özel logo ekleyebilirsin. Tamamen özel bir tasarım için onu PointCalc Studio'da kendin yap ya da WhatsApp veya Instagram'dan bize ulaş, senin için yapalım.</p></div>
+        <div class="faq-a"><p>Evet. Herhangi bir tasarımı yeniden renklendir, arka planı değiştir ve logolarını ekle. Tamamen özel bir görünüm için Studio'yu kullan ya da bize yaz.</p></div>
       </div>
     </div>
   </div>
@@ -562,12 +578,12 @@
 <!-- ============ FINAL CTA ============ -->
 <section class="pad cta cta-kit" id="download">
   <div class="wrap">
-    <div class="cta-card reveal">
+    <div class="cta-card">
       <h2>Bir sonraki turnuvanı<br /><span lang="en">PointCalc</span> ile yönet</h2>
-      <p>iOS ve Android'de ücretsiz. Şimdiye kadar 150 binden fazla indirildi.</p>
+      <p>iOS ve Android'de ücretsiz, 150K+ indirme.</p>
       <div class="store-badges">
-        <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img decoding="async" loading="lazy" src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1752019200" alt="App Store'dan indir" /></a>
-        <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img decoding="async" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play'den edin" /></a>
+        <a href="https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141"><img decoding="async" loading="lazy" src="../img/badges/app-store.svg" width="120" height="40" alt="App Store'dan indir" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.pointcalc.global"><img decoding="async" loading="lazy" src="../img/badges/google-play.svg" width="180" height="53" alt="Google Play'den edin" /></a>
       </div>
       <div class="cta-wall" aria-hidden="true"><img decoding="async" src="../img/home/poster-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="../img/home/warhead-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="../img/home/poster-freefire-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="../img/home/table-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="../img/home/slotlist-freefire-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="../img/home/fraggers-snax-blue-rock-may.webp" alt="" loading="lazy" /><img decoding="async" src="../img/home/certificate-snax-blue-rock-may.webp" alt="" loading="lazy" /></div>
     </div>
@@ -641,42 +657,38 @@
     q.parentElement.classList.toggle('open');
   });
 
-  // template vault: duplicate tracks for seamless loop
-  document.querySelectorAll('.vault-track').forEach(t => { t.innerHTML += t.innerHTML; });
+  // hero deck: tap a back card and it swaps places with the one in front
+  (function () {
+    var deck = document.getElementById('heroDeck'); if (!deck) return;
+    deck.addEventListener('click', function (e) {
+      var c = e.target.closest('.deck-card'); if (!c || c.dataset.pos === 'front') return;
+      var f = deck.querySelector('[data-pos="front"]');
+      f.dataset.pos = c.dataset.pos; f.removeAttribute('aria-current');
+      c.dataset.pos = 'front'; c.setAttribute('aria-current', 'true');
+    });
+  })();
 
-  // reveal on scroll
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach((el, i) => {
-    el.style.transitionDelay = (Math.min(i % 4, 3) * 60) + 'ms';
-    io.observe(el);
-  });
+  // hero dock: on a phone, send the one button straight to that phone's store
+  (function () {
+    var a = document.getElementById('dockCta'); if (!a) return;
+    var ua = navigator.userAgent;
+    if (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) a.href = 'https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141';
+    else if (/Android/.test(ua)) a.href = 'https://play.google.com/store/apps/details?id=com.pointcalc.global';
+  })();
 
   // ---- robust in-page anchor handling for shared section links ----
-  // Fixes: sticky-nav overlap, layout shift from marquee/vault duplication
-  // after the browser's initial jump, and .reveal hiding the linked target.
+  // Fixes: sticky-nav overlap and late layout shift after the browser's initial jump.
   var NAV_OFFSET = 92;
-  function revealAround(el) {
-    document.querySelectorAll('.reveal').forEach(function (r) {
-      if (r === el || el.contains(r) || r.contains(el)) {
-        r.style.transitionDelay = '0ms';
-        r.classList.add('in');
-        io.unobserve(r);
-      }
-    });
-  }
   function scrollToHash(hash, smooth) {
     if (!hash || hash === '#') return false;
     var el;
     try { el = document.querySelector(hash); } catch (e) { return false; }
     if (!el) return false;
-    revealAround(el);
     var go = function () {
       var y = el.getBoundingClientRect().top + window.pageYOffset - NAV_OFFSET;
       window.scrollTo({ top: Math.max(0, y), behavior: smooth ? 'smooth' : 'auto' });
     };
-    // wait two frames so duplicated marquee/vault tracks + fonts settle first
+    // wait two frames so images and fonts settle first
     requestAnimationFrame(function () { requestAnimationFrame(go); });
     return true;
   }
@@ -718,23 +730,45 @@
 <script>
   // theme toggle (dark default / light)
   (function(){
-    var btn = document.getElementById('themeBtn'); if (!btn) return;
+    var btns = document.querySelectorAll('.theme-btn'); if (!btns.length) return;
     var meta = document.querySelector('meta[name="theme-color"]');
     function sync(){
       var light = document.documentElement.getAttribute('data-theme') === 'light';
-      if (meta) meta.setAttribute('content', light ? '#faf6f5' : '#08080b');
-      btn.setAttribute('aria-pressed', light ? 'true' : 'false');
+      if (meta) meta.setAttribute('content', light ? '#ffffff' : '#08080b');
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', light ? 'true' : 'false'); });
     }
-    btn.addEventListener('click', function(){
+    btns.forEach(function (x) { x.addEventListener('click', function(){
       var r = document.documentElement;
       var light = r.getAttribute('data-theme') === 'light';
       if (light) { r.removeAttribute('data-theme'); } else { r.setAttribute('data-theme', 'light'); }
       try { localStorage.setItem('pc-theme', light ? 'dark' : 'light'); } catch (e) {}
       sync();
-    });
+    }); });
     sync();
   })();
 </script>
 <script>document.querySelectorAll('.sf-compare').forEach(function(c){var r=c.querySelector('input');function s(){c.style.setProperty('--pos',r.value+'%');}r.addEventListener('input',s);s();});</script>
+<script>
+  // phone menu: a full-screen sheet. It locks the page behind it and closes on a link, on Escape,
+  // or when the screen gets wide. On the home page the bar's Download hides while the hero dock shows.
+  (function () {
+    var nav = document.getElementById('nav'), b = document.getElementById('burger'); if (!nav || !b) return;
+    var root = document.documentElement;
+    function set(open) { nav.classList.toggle('open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+    new MutationObserver(function () { root.classList.toggle('nav-locked', nav.classList.contains('open')); }).observe(nav, { attributes: true, attributeFilter: ['class'] });
+    nav.querySelector('.nav-links').addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); b.focus(); } });
+    var wide = matchMedia('(min-width: 941px)');
+    (wide.addEventListener ? wide.addEventListener.bind(wide, 'change') : wide.addListener.bind(wide))(function (m) { if (m.matches) set(false); });
+    var dock = document.querySelector('.hero .dock');
+    if (dock && 'IntersectionObserver' in window) new IntersectionObserver(function (es) { nav.classList.toggle('dock-on', es[0].isIntersecting); }).observe(dock);
+    // on a phone, Download goes straight to that phone's store
+    var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), android = /Android/.test(ua);
+    document.querySelectorAll('[data-store]').forEach(function (a) {
+      if (ios) a.href = 'https://apps.apple.com/in/app/pointcalc-custom-pt-maker/id6747952141';
+      else if (android) a.href = 'https://play.google.com/store/apps/details?id=com.pointcalc.global';
+    });
+  })();
+</script>
 </body>
 </html>

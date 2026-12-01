@@ -21,22 +21,17 @@ html[dir="rtl"] body * { letter-spacing: normal !important; }
 html[dir="rtl"] h1,
 html[dir="rtl"] h2,
 html[dir="rtl"] h3 { line-height: 1.15; font-weight: 700; }
-html[dir="rtl"] .hero h1 { line-height: 1.12; }
-/* Cairo is much wider than Anton: keep the hero headline on its three lines */
-html[dir="rtl"] .hero h1 { font-size: clamp(2.5rem, 5.4vw, 5rem); }
+/* the hero word is the Latin brand name: keep it in Anton, left to right, sized to the screen */
+html[dir="rtl"] .hero .hero-word { font-family: "Anton", "Arial Narrow", sans-serif; font-weight: 400; font-size: var(--word); line-height: 0.86; direction: ltr; }
 html[dir="rtl"] .hf-text h3,
 html[dir="rtl"] .feat h3,
 html[dir="rtl"] .faq-q { font-weight: 700; }
 
 /* ---- nav ---- */
 html[dir="rtl"] .nav-links { margin-left: 0; margin-right: auto; }
-html[dir="rtl"] .nav-cta { margin-left: 0; margin-right: 8px; }
-html[dir="rtl"] .nav-burger { margin-left: 0; margin-right: 8px; }
+@media (min-width: 941px) { html[dir="rtl"] .nav-cta { margin-left: 0; margin-right: 8px; } }
 
 /* ---- tag accent lines flip automatically via flex ---- */
-
-/* ---- guide connector arrows point the other way ---- */
-html[dir="rtl"] .tut-spine .arrow { transform: scaleX(-1); }
 
 /* ---- step accent bar grows from the right ---- */
 
@@ -47,14 +42,9 @@ html[dir="rtl"] .faq-q { text-align: right; }
 
 /* ---- legal / privacy lists ---- */
 html[dir="rtl"] .legal ul li { padding-left: 0; padding-right: 24px; }
-html[dir="rtl"] .legal ul li::before { left: auto; right: 4px; }
+html[dir="rtl"] .legal ul li::before { left: auto; right: 2px; }
 html[dir="rtl"] .legal a { text-underline-offset: 3px; }
 html[dir="rtl"] .toc ol { padding-left: 0; padding-right: 20px; }
-
-/* ---- guide tutorial rail border side ---- */
-html[dir="rtl"] .tut-rail a { border-left: 0; border-right: 2px solid var(--line); }
-html[dir="rtl"] .tut-rail a.active { border-right-color: var(--acid); }
-html[dir="rtl"] .tut-sub::before { /* accent line via flex gap, fine */ }
 
 /* ---- language menu aligns to the (visual) start ---- */
 html[dir="rtl"] .lang-menu { inset-inline-end: 0; }
@@ -70,13 +60,11 @@ html[dir="rtl"] .free-switch[aria-checked="true"] .sw::after { transform: transl
 /* row arrows keep ‹ on the left and › on the right */
 html[dir="rtl"] .shelf-nav { flex-direction: row-reverse; }
 html[dir="rtl"] .shelf-head .hl { background: linear-gradient(-90deg, var(--line-2), transparent); }
-/* hero wall: the marquee track stays left-to-right so it loops without a gap,
-   and the veil darkens the right side where the text sits */
+/* hero wall: the rows stay left-to-right, and the veil darkens the right side where the text sits */
 html[dir="rtl"] .dhero-wall { direction: ltr; }
 @media (min-width: 641px) {
   html[dir="rtl"] .dhero-veil {
     background:
-      radial-gradient(640px 380px at 82% 30%, var(--acid-dim), transparent 68%),
       linear-gradient(-90deg, var(--bg) 18%, color-mix(in srgb, var(--bg) 78%, transparent) 52%, color-mix(in srgb, var(--bg) 42%, transparent) 100%),
       linear-gradient(180deg, color-mix(in srgb, var(--bg) 55%, transparent), transparent 30%, transparent 62%, var(--bg) 96%);
   }
@@ -84,5 +72,5 @@ html[dir="rtl"] .dhero-wall { direction: ltr; }
 
 /* numbers, prices, latin brand tokens stay LTR inside RTL text */
 html[dir="rtl"] .pprice,
-html[dir="rtl"] .hero-stats .st b,
+html[dir="rtl"] .hero-score dd,
 html[dir="rtl"] .stat-value { direction: ltr; unicode-bidi: isolate; }

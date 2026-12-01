@@ -1433,6 +1433,481 @@
    "en": "The same artwork as a finished team poster in PointCalc",
    "ar": "التصميم الفني نفسه كبوستر فريق جاهز في PointCalc",
    "tr": "Aynı görsel, PointCalc'te bitmiş bir takım posteri olarak"
+  },
+  {
+   "en": "AI points table (PT) maker for BGMI, PUBG Mobile and Free Fire organisers",
+   "ar": "صانع جداول النقاط (PT) بالذكاء الاصطناعي لمنظّمي BGMI وPUBG Mobile وFree Fire",
+   "tr": "BGMI, PUBG Mobile ve Free Fire organizatörleri için yapay zekâlı puan tablosu (PT) aracı"
+  },
+  {
+   "en": ": AI point table maker for BGMI, PUBG Mobile and Free Fire",
+   "ar": ": صانع جداول النقاط بالذكاء الاصطناعي لـ BGMI وPUBG Mobile وFree Fire",
+   "tr": ": BGMI, PUBG Mobile ve Free Fire için yapay zekâlı puan tablosu aracı"
+  },
+  {
+   "en": "Points table, warhead, fraggers and posters, all from your screenshots",
+   "ar": "جدول النقاط وأقوى الفرق وأبرز اللاعبين والبوسترات، كلها من لقطاتك",
+   "tr": "Puan tablosu, Warhead, fragçılar ve posterler, hepsi ekran görüntülerinden"
+  },
+  {
+   "en": "iPhone and Android",
+   "ar": "iPhone وAndroid",
+   "tr": "iPhone ve Android"
+  },
+  {
+   "en": "Try the AI free for 3 days",
+   "ar": "جرّب الذكاء الاصطناعي مجانًا لمدة 3 أيام",
+   "tr": "Yapay zekâyı 3 gün ücretsiz dene"
+  },
+  {
+   "en": "Made in Kerala by xbeastop, since September 2021",
+   "ar": "صُنع في كيرالا بواسطة xbeastop، منذ سبتمبر 2021",
+   "tr": "xbeastop tarafından Kerala'da yapıldı, Eylül 2021'den beri"
+  },
+  {
+   "en": "Post the points table before the next lobby",
+   "ar": "انشر جدول النقاط قبل اللوبي التالي",
+   "tr": "Puan tablosunu bir sonraki lobiden önce paylaş"
+  },
+  {
+   "en": "Upload the lobby and result screenshots, and PointCalc does the math and the graphics.",
+   "ar": "ارفع لقطات اللوبي والنتائج، ويتولى PointCalc الحساب والتصاميم.",
+   "tr": "Lobi ve sonuç ekran görüntülerini yükle, hesabı ve görselleri PointCalc yapsın."
+  },
+  {
+   "en": "Lobby and result screens from BGMI, PUBG Mobile or Free Fire.",
+   "ar": "لقطات اللوبي والنتائج من BGMI أو PUBG Mobile أو Free Fire.",
+   "tr": "BGMI, PUBG Mobile veya Free Fire'dan lobi ve sonuç ekranları."
+  },
+  {
+   "en": "PointCalc reads them",
+   "ar": "PointCalc يقرأها",
+   "tr": "<span lang=\"en\">PointCalc</span> bunları okur"
+  },
+  {
+   "en": "It reads every placement and kill, and you can change any number.",
+   "ar": "يقرأ كل ترتيب وكل قتل، ويمكنك تغيير أي رقم.",
+   "tr": "Her sıralamayı ve her kill'i okur, istediğin sayıyı değiştirebilirsin."
+  },
+  {
+   "en": "Post the graphics",
+   "ar": "انشر التصاميم",
+   "tr": "Görselleri paylaş"
+  },
+  {
+   "en": "Pick a design, add your logo and post it.",
+   "ar": "اختر تصميمًا، وأضِف شعارك، ثم انشره.",
+   "tr": "Bir tasarım seç, logonu ekle ve paylaş."
+  },
+  {
+   "en": "What if the AI gets a team wrong?",
+   "ar": "ماذا لو أخطأ الذكاء الاصطناعي في فريق؟",
+   "tr": "Yapay zekâ bir takımı yanlış okursa?"
+  },
+  {
+   "en": "It tells you. Anything it can&#39;t match gets flagged, so you fix it before the teams see the table.",
+   "ar": "يخبرك بذلك. كل ما لا يستطيع مطابقته يُعلَّم، فتصحّحه قبل أن ترى الفرق الجدول.",
+   "tr": "Sana söyler. Eşleştiremediği her şey işaretlenir, sen de takımlar tabloyu görmeden düzeltirsin."
+  },
+  {
+   "en": "<b>No team found.</b> Pick the right team from the open slots.",
+   "ar": "<b>No team found.</b> اختر الفريق الصحيح من الخانات المتاحة.",
+   "tr": "<b>No team found.</b> Açık slotlardan doğru takımı seç."
+  },
+  {
+   "en": "<b>Kills look off.</b> Check the screenshot and correct the count.",
+   "ar": "<b>عدد القتلات غير صحيح؟</b> راجع اللقطة وصحّح العدد.",
+   "tr": "<b>Kill sayısı yanlış mı?</b> Ekran görüntüsüne bak ve sayıyı düzelt."
+  },
+  {
+   "en": "<b>Missing team.</b> Add it, and the slot number is already filled in.",
+   "ar": "<b>Missing team.</b> أضِفه، ورقم الخانة معبّأ مسبقًا.",
+   "tr": "<b>Missing team.</b> Ekle, slot numarası zaten dolu."
+  },
+  {
+   "en": "See all 190+ designs",
+   "ar": "شاهد كل التصاميم الـ 190+",
+   "tr": "190+ tasarımın hepsini gör"
+  },
+  {
+   "en": "47 are free, and new premium sets come out every month.",
+   "ar": "47 منها مجانية، وتصدر مجموعات Premium جديدة كل شهر.",
+   "tr": "47'si ücretsiz ve her ay yeni premium setler çıkıyor."
+  },
+  {
+   "en": "Every graphic a match day needs",
+   "ar": "كل تصميم يحتاجه يوم المباريات",
+   "tr": "Bir maç gününün ihtiyaç duyduğu her görsel"
+  },
+  {
+   "en": "From the slot list before the lobby to certificates after the final.",
+   "ar": "من قائمة الخانات قبل اللوبي إلى الشهادات بعد النهائي.",
+   "tr": "Lobiden önceki slot listesinden finalden sonraki sertifikalara."
+  },
+  {
+   "en": "One upload fills them all",
+   "ar": "رفع واحد يملأها كلها",
+   "tr": "Tek yükleme hepsini doldurur"
+  },
+  {
+   "en": "Every design below fills in from the same lobby and result screenshots.",
+   "ar": "كل تصميم أدناه يمتلئ من لقطات اللوبي والنتائج نفسها.",
+   "tr": "Aşağıdaki her tasarım aynı lobi ve sonuç ekran görüntülerinden dolar."
+  },
+  {
+   "en": "Add teams once and get a slot list and a poster for every squad.",
+   "ar": "أضِف الفرق مرة واحدة واحصل على قائمة خانات وبوستر لكل فريق.",
+   "tr": "Takımları bir kez ekle, slot listesi ve her takım için bir poster al."
+  },
+  {
+   "en": "Fresh standings after every match, in one look all season.",
+   "ar": "ترتيب جديد بعد كل مباراة، بمظهر واحد طوال الموسم.",
+   "tr": "Her maçtan sonra güncel sıralama, bütün sezon aynı görünümle."
+  },
+  {
+   "en": "The MVP of every lobby gets a stat card in your colours.",
+   "ar": "أفضل لاعب في كل لوبي يحصل على بطاقة إحصائيات بألوانك.",
+   "tr": "Her lobinin MVP'si senin renklerinde bir istatistik kartı alır."
+  },
+  {
+   "en": "Filled in with each winner&#39;s placement, kills and points.",
+   "ar": "معبّأة بترتيب كل فائز وقتلاته ونقاطه.",
+   "tr": "Her kazananın sırası, kill'leri ve puanlarıyla doldurulur."
+  },
+  {
+   "en": "Built in Kerala by xbeastop",
+   "ar": "صُنع في كيرالا بواسطة xbeastop",
+   "tr": "Kerala'da xbeastop tarafından yapıldı"
+  },
+  {
+   "en": "In 2021 I was running PUBG scrims and losing hours after every match to points and Photoshop, so I built an app to do it.",
+   "ar": "في 2021 كنت أنظّم سكريمات PUBG وأضيّع ساعات بعد كل مباراة على النقاط وPhotoshop، فبنيت تطبيقًا يقوم بذلك.",
+   "tr": "2021'de PUBG scrim'leri düzenliyordum ve her maçtan sonra puanlara ve Photoshop'a saatler harcıyordum, ben de bunu yapan bir uygulama yaptım."
+  },
+  {
+   "en": "I was a BCA student who only knew C. After one 14-hour Android tutorial I had a prototype within a week, and then decided to make one app any organiser could set up their own way.",
+   "ar": "كنت طالب BCA لا أعرف سوى لغة C. بعد درس Android واحد مدته 14 ساعة صار لدي نموذج أولي خلال أسبوع، ثم قررت أن أصنع تطبيقًا واحدًا يمكن لأي منظّم أن يضبطه على طريقته.",
+   "tr": "Sadece C bilen bir BCA öğrencisiydim. 14 saatlik tek bir Android eğitiminden sonra bir hafta içinde prototipim hazırdı, sonra her organizatörün kendi tarzında kurabileceği tek bir uygulama yapmaya karar verdim."
+  },
+  {
+   "en": "Today I&#39;m an Android developer at Wrench Solutions in Kochi, and PointCalc is still my side project.",
+   "ar": "اليوم أعمل مطوّر Android في Wrench Solutions في كوتشي، وما زال PointCalc مشروعي الجانبي.",
+   "tr": "Bugün Kochi'de Wrench Solutions'ta Android geliştiricisiyim ve PointCalc hâlâ yan projem."
+  },
+  {
+   "en": "No more copying team names out of WhatsApp. Captains fill in a form, and you approve them in the app.",
+   "ar": "لا مزيد من نسخ أسماء الفرق من WhatsApp. يملأ القادة نموذجًا، وأنت توافق عليهم في التطبيق.",
+   "tr": "WhatsApp'tan takım adı kopyalamaya son. Kaptanlar bir form doldurur, sen de uygulamada onaylarsın."
+  },
+  {
+   "en": "Turn on Open registration and share the link in your groups.",
+   "ar": "فعّل «تسجيل مفتوح» وشارك الرابط في مجموعاتك.",
+   "tr": "Açık kaydı (Open registration) aç ve bağlantıyı gruplarında paylaş."
+  },
+  {
+   "en": "They sign up in any browser, with no app or account.",
+   "ar": "يسجّلون من أي متصفح، بلا تطبيق أو حساب.",
+   "tr": "Herhangi bir tarayıcıdan, uygulama ya da hesap olmadan kaydolurlar."
+  },
+  {
+   "en": "Check each team&#39;s proof, then approve or reject it.",
+   "ar": "راجع إثبات كل فريق، ثم وافق عليه أو ارفضه.",
+   "tr": "Her takımın kanıtını kontrol et, sonra onayla ya da reddet."
+  },
+  {
+   "en": "Split approved teams into groups, each one ready for points.",
+   "ar": "قسّم الفرق المقبولة إلى مجموعات، كل منها جاهزة للنقاط.",
+   "tr": "Onaylanan takımları gruplara ayır, her biri puanlamaya hazır."
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>Entry tasks, like an Instagram follow or a payment screenshot",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>مهام الدخول، مثل متابعة على Instagram أو لقطة دفع",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>Instagram takibi ya da ödeme ekran görüntüsü gibi katılım görevleri"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>Drag teams between slots",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>اسحب الفرق بين الخانات",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>Takımları slotlar arasında sürükle"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>Send every captain their slot on WhatsApp",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>أرسل لكل قائد خانته على WhatsApp",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>Her kaptana slotunu WhatsApp'tan gönder"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>Your logo, prize pool and rules on the page",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>شعارك ومجموع الجوائز والقواعد على الصفحة",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>Logon, ödül havuzun ve kuralların sayfada"
+  },
+  {
+   "en": "Up to 50 teams per event on Premium, and up to 1000 on the bigger plans.",
+   "ar": "حتى 50 فريقًا لكل فعالية مع Premium، وحتى 1000 في الخطط الأكبر.",
+   "tr": "Premium'da etkinlik başına 50 takıma kadar, daha büyük planlarda 1000'e kadar."
+  },
+  {
+   "en": "Turn your org&#39;s own artwork into a design your whole admin team can post results with.",
+   "ar": "حوّل تصميم منظمتك الخاص إلى قالب يستطيع فريق المشرفين كله نشر النتائج به.",
+   "tr": "Organizasyonunun kendi görselini, tüm admin ekibinin sonuç paylaşabileceği bir tasarıma dönüştür."
+  },
+  {
+   "en": "In PointCalc Studio",
+   "ar": "في PointCalc Studio",
+   "tr": "PointCalc Studio'da"
+  },
+  {
+   "en": "Your own poster or background, as JPG, PNG or WebP.",
+   "ar": "ملصقك أو خلفيتك الخاصة، بصيغة JPG أو PNG أو WebP.",
+   "tr": "Kendi posterin ya da arka planın, JPG, PNG veya WebP olarak."
+  },
+  {
+   "en": "Studio finds the rows and logo boxes and puts everything in place.",
+   "ar": "يجد Studio الصفوف ومربعات الشعارات ويضع كل شيء في مكانه.",
+   "tr": "Studio satırları ve logo kutularını bulur, her şeyi yerine koyar."
+  },
+  {
+   "en": "Then in PointCalc",
+   "ar": "ثم في PointCalc",
+   "tr": "Sonra PointCalc'te"
+  },
+  {
+   "en": "Admins open it once, and the design stays in their app.",
+   "ar": "يفتحه المشرفون مرة واحدة، ويبقى التصميم في تطبيقهم.",
+   "tr": "Adminler bir kez açar, tasarım uygulamalarında kalır."
+  },
+  {
+   "en": "Table, warhead, fraggers, slot list, poster and certificate.",
+   "ar": "الجدول وأقوى الفرق وأبرز اللاعبين وقائمة الخانات والبوستر والشهادة.",
+   "tr": "Tablo, Warhead, fragçılar, slot listesi, poster ve sertifika."
+  },
+  {
+   "en": "Your fonts and colours",
+   "ar": "خطوطك وألوانك",
+   "tr": "Fontların ve renklerin"
+  },
+  {
+   "en": "About 25 built in, or add your own. Pick colours from your image.",
+   "ar": "نحو 25 خطًا مدمجًا، أو أضِف خطك. اختر الألوان من صورتك.",
+   "tr": "Yaklaşık 25 hazır font var ya da kendininkini ekle. Renkleri görselinden seç."
+  },
+  {
+   "en": "Preview with sample data or one of your tournaments.",
+   "ar": "عاين ببيانات تجريبية أو بإحدى بطولاتك.",
+   "tr": "Örnek verilerle ya da turnuvalarından biriyle önizle."
+  },
+  {
+   "en": "Fix it later, and people get the update when they reopen the link.",
+   "ar": "صحّحه لاحقًا، ويحصل الآخرون على التحديث عند فتح الرابط مجددًا.",
+   "tr": "Sonra düzelt, bağlantıyı yeniden açanlar güncellemeyi alır."
+  },
+  {
+   "en": "Links for designs you buy never expire. Studio Pro links stop when the plan ends. Prices are from Google Play.",
+   "ar": "روابط التصاميم التي تشتريها لا تنتهي أبدًا. روابط Studio Pro تتوقف عند انتهاء الخطة. الأسعار من Google Play.",
+   "tr": "Satın aldığın tasarımların bağlantıları hiç sona ermez. Studio Pro bağlantıları plan bitince durur. Fiyatlar Google Play'den."
+  },
+  {
+   "en": "Start free, and pay only for what you add",
+   "ar": "ابدأ مجانًا، وادفع فقط مقابل ما تضيفه",
+   "tr": "Ücretsiz başla, yalnızca eklediğin için öde"
+  },
+  {
+   "en": "Upgrade for premium designs, bigger sign-ups, or AI that reads your screenshots.",
+   "ar": "رقِّ للحصول على تصاميم Premium، أو تسجيل أكبر، أو ذكاء اصطناعي يقرأ لقطاتك.",
+   "tr": "Premium tasarımlar, daha büyük kayıtlar ya da ekran görüntülerini okuyan yapay zekâ için yükselt."
+  },
+  {
+   "en": "Manual entry, the core features and the free designs.",
+   "ar": "الإدخال اليدوي، والميزات الأساسية، والتصاميم المجانية.",
+   "tr": "Elle giriş, temel özellikler ve ücretsiz tasarımlar."
+  },
+  {
+   "en": "Weekly scrims you enter by hand",
+   "ar": "سكريمات أسبوعية تُدخلها يدويًا",
+   "tr": "Elle girdiğin haftalık scrim'ler"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>Unlimited tables, warheads and posters",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>جداول وأقوى الفرق وبوسترات بلا حدود",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>Sınırsız tablo, Warhead ve poster"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>All premium designs",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>كل تصاميم Premium",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>Tüm premium tasarımlar"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>Slot list, fraggers and certificates",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>قائمة الخانات وأبرز اللاعبين والشهادات",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>Slot listesi, fragçılar ve sertifikalar"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>Sign-ups for up to 50 teams",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>تسجيل حتى 50 فريقًا",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>50 takıma kadar kayıt"
+  },
+  {
+   "en": "Open tournaments with more than 50 teams",
+   "ar": "بطولات مفتوحة بأكثر من 50 فريقًا",
+   "tr": "50'den fazla takımlı açık turnuvalar"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>Team logos and screenshot proof",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>شعارات الفرق وإثبات باللقطات",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>Takım logoları ve ekran görüntüsü kanıtı"
+  },
+  {
+   "en": "When you want the AI to read your screenshots",
+   "ar": "عندما تريد أن يقرأ الذكاء الاصطناعي لقطاتك",
+   "tr": "Ekran görüntülerini yapay zekânın okumasını istediğinde"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>Tables, warhead and fraggers fill in on their own",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>الجداول وأقوى الفرق وأبرز اللاعبين تمتلئ تلقائيًا",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>Tablolar, Warhead ve fragçılar kendiliğinden dolar"
+  },
+  {
+   "en": "An admin team on up to 5 phones",
+   "ar": "فريق مشرفين على ما يصل إلى 5 هواتف",
+   "tr": "5 telefona kadar bir admin ekibi"
+  },
+  {
+   "en": "<span class=\"ck\" aria-hidden=\"true\"></span>One account on up to 5 phones",
+   "ar": "<span class=\"ck\" aria-hidden=\"true\"></span>حساب واحد على ما يصل إلى 5 هواتف",
+   "tr": "<span class=\"ck\" aria-hidden=\"true\"></span>5 telefona kadar tek hesap"
+  },
+  {
+   "en": "New users get 3 days free on monthly and longer plans. Prices are in INR, converted by the store at checkout.",
+   "ar": "يحصل المستخدمون الجدد على 3 أيام مجانًا في الخطط الشهرية والأطول. الأسعار بالروبية الهندية، ويحوّلها المتجر عند الدفع.",
+   "tr": "Yeni kullanıcılar aylık ve daha uzun planlarda 3 gün ücretsiz alır. Fiyatlar INR cinsindendir, mağaza ödeme sırasında çevirir."
+  },
+  {
+   "en": "What organisers wrote on Google Play",
+   "ar": "ما كتبه المنظّمون على Google Play",
+   "tr": "Organizatörlerin Google Play'de yazdıkları"
+  },
+  {
+   "en": "5 stars on Google Play",
+   "ar": "5 نجوم على Google Play",
+   "tr": "Google Play'de 5 yıldız"
+  },
+  {
+   "en": "Questions before you download",
+   "ar": "أسئلة قبل التحميل",
+   "tr": "İndirmeden önce sorular"
+  },
+  {
+   "en": "BGMI, PUBG Mobile and Free Fire. The AI reads lobby and result screens from all three.",
+   "ar": "BGMI وPUBG Mobile وFree Fire. يقرأ الذكاء الاصطناعي لقطات اللوبي والنتائج من الثلاثة.",
+   "tr": "BGMI, PUBG Mobile ve Free Fire. Yapay zekâ üçünün de lobi ve sonuç ekranlarını okur."
+  },
+  {
+   "en": "Upload a match&#39;s lobby and result screens. The AI reads placements, kills and player stats, and you can edit anything before you publish.",
+   "ar": "ارفع لقطات اللوبي والنتائج لمباراة. يقرأ الذكاء الاصطناعي الترتيب والقتلات وإحصاءات اللاعبين، ويمكنك تعديل أي شيء قبل النشر.",
+   "tr": "Bir maçın lobi ve sonuç ekranlarını yükle. Yapay zekâ sıralamaları, kill'leri ve oyuncu istatistiklerini okur; yayınlamadan önce her şeyi düzenleyebilirsin."
+  },
+  {
+   "en": "What if the AI reads something wrong?",
+   "ar": "ماذا لو قرأ الذكاء الاصطناعي شيئًا بشكل خاطئ؟",
+   "tr": "Yapay zekâ bir şeyi yanlış okursa?"
+  },
+  {
+   "en": "It flags anything it can&#39;t match, and you fix it before publishing. Clear, uncropped screenshots with the game in English work best.",
+   "ar": "يعلّم كل ما لا يستطيع مطابقته، وتصحّحه قبل النشر. أفضل النتائج مع لقطات واضحة غير مقصوصة واللعبة بالإنجليزية.",
+   "tr": "Eşleştiremediği her şeyi işaretler, sen de yayınlamadan önce düzeltirsin. En iyi sonucu net, kırpılmamış ve oyun dili İngilizce olan ekran görüntüleri verir."
+  },
+  {
+   "en": "How are ties broken?",
+   "ar": "كيف يُكسر التعادل؟",
+   "tr": "Eşitlikler nasıl bozulur?"
+  },
+  {
+   "en": "By placement by default. If your rules use kills, switch the points table&#39;s sort preference to Kills.",
+   "ar": "بالترتيب افتراضيًا. إذا كانت قواعدك تعتمد على القتلات، غيّر تفضيل الترتيب في جدول النقاط إلى Kills.",
+   "tr": "Varsayılan olarak sıralamaya göre. Kuralların kill'e göreyse, puan tablosunun sıralama tercihini Kills yap."
+  },
+  {
+   "en": "Does it work without internet?",
+   "ar": "هل يعمل بدون إنترنت؟",
+   "tr": "İnternetsiz çalışır mı?"
+  },
+  {
+   "en": "Calculating, manual entry and exports work offline. The AI and team sign-ups need internet.",
+   "ar": "الحساب والإدخال اليدوي والتصدير تعمل دون اتصال. الذكاء الاصطناعي وتسجيل الفرق يحتاجان إلى الإنترنت.",
+   "tr": "Hesaplama, elle giriş ve dışa aktarma çevrimdışı çalışır. Yapay zekâ ve takım kayıtları internet ister."
+  },
+  {
+   "en": "Yes, the core features are free. Paid plans start at ₹30 a week, and Premium + AI at ₹150 a week.",
+   "ar": "نعم، الميزات الأساسية مجانية. تبدأ الخطط المدفوعة من ₹30 أسبوعيًا، وPremium + AI من ₹150 أسبوعيًا.",
+   "tr": "Evet, temel özellikler ücretsiz. Ücretli planlar haftalık ₹30'dan, Premium + AI haftalık ₹150'den başlar."
+  },
+  {
+   "en": "Yes. Share your registration link, captains sign up in their browser, and you approve each team.",
+   "ar": "نعم. شارك رابط التسجيل، فيسجّل القادة من المتصفح، وأنت توافق على كل فريق.",
+   "tr": "Evet. Kayıt bağlantını paylaş, kaptanlar tarayıcıdan kaydolur, sen de her takımı onaylarsın."
+  },
+  {
+   "en": "A second app for designers. Turn your own artwork into a design and share it as a link that imports into PointCalc. You don&#39;t need it if the built-in designs are enough.",
+   "ar": "تطبيق ثانٍ للمصممين. حوّل عملك الفني إلى تصميم وشاركه كرابط يُستورد إلى PointCalc. لا تحتاجه إذا كانت التصاميم المدمجة تكفيك.",
+   "tr": "Tasarımcılar için ikinci bir uygulama. Kendi görselini bir tasarıma dönüştür ve PointCalc'e aktarılan bir bağlantı olarak paylaş. Hazır tasarımlar yetiyorsa gerekmez."
+  },
+  {
+   "en": "Free to download. One design is ₹79, paid once (₹200 for certificates and top-team tables). Studio Pro is ₹499 a month, and its links stop when the plan ends.",
+   "ar": "التحميل مجاني. التصميم الواحد بـ ₹79 يُدفع مرة واحدة (₹200 للشهادات وجداول أفضل الفرق). Studio Pro بـ ₹499 شهريًا، وتتوقف روابطه عند انتهاء الخطة.",
+   "tr": "İndirmesi ücretsiz. Bir tasarım ₹79, tek seferlik (sertifikalar ve en iyi takım tabloları ₹200). Studio Pro aylık ₹499 ve bağlantıları plan bitince durur."
+  },
+  {
+   "en": "Yes. Recolour any design, swap the background and add your logos. For a fully custom look, use Studio or message us.",
+   "ar": "نعم. أعد تلوين أي تصميم، وبدّل الخلفية، وأضِف شعاراتك. ولمظهر مخصص بالكامل، استخدم Studio أو راسلنا.",
+   "tr": "Evet. Herhangi bir tasarımı yeniden renklendir, arka planı değiştir ve logolarını ekle. Tamamen özel bir görünüm için Studio'yu kullan ya da bize yaz."
+  },
+  {
+   "en": "Free on iOS and Android, with 150K+ downloads.",
+   "ar": "مجاني على iOS وAndroid، بأكثر من 150K تنزيل.",
+   "tr": "iOS ve Android'de ücretsiz, 150K+ indirme."
+  },
+  {
+   "en": "Get PointCalc",
+   "ar": "احصل على PointCalc",
+   "tr": "PointCalc'i edin"
+  },
+  {
+   "en": "Store ratings and downloads",
+   "ar": "تقييمات المتجر والتنزيلات",
+   "tr": "Mağaza puanları ve indirmeler"
+  },
+  {
+   "en": "The Blue Rock design set",
+   "ar": "مجموعة تصاميم Blue Rock",
+   "tr": "Blue Rock tasarım seti"
+  },
+  {
+   "en": "Warhead design from the Blue Rock set",
+   "ar": "تصميم أقوى الفرق من مجموعة Blue Rock",
+   "tr": "Blue Rock setinden Warhead tasarımı"
+  },
+  {
+   "en": "Top fraggers design from the Blue Rock set",
+   "ar": "تصميم أبرز اللاعبين من مجموعة Blue Rock",
+   "tr": "Blue Rock setinden en iyi fragçılar tasarımı"
+  },
+  {
+   "en": "Points table design from the Blue Rock set",
+   "ar": "تصميم جدول النقاط من مجموعة Blue Rock",
+   "tr": "Blue Rock setinden puan tablosu tasarımı"
+  },
+  {
+   "en": "A result screenshot flagged No team found, tap to update",
+   "ar": "لقطة نتائج مُعلَّمة بـ No team found، اضغط للتحديث",
+   "tr": "No team found olarak işaretlenmiş bir sonuç ekranı, güncellemek için dokun"
+  },
+  {
+   "en": "A team&#39;s players with their finishes and a box to correct the kill count",
+   "ar": "لاعبو فريق مع قتلاتهم ومربع لتصحيح عدد القتلات",
+   "tr": "Bir takımın oyuncuları, kill sayıları ve sayıyı düzeltme kutusu"
+  },
+  {
+   "en": "A slot flagged Missing team, tap to add team for slot 25",
+   "ar": "خانة مُعلَّمة بـ Missing team، اضغط لإضافة فريق للخانة 25",
+   "tr": "Missing team olarak işaretlenmiş bir slot, slot 25'e takım eklemek için dokun"
   }
  ]
 }
