@@ -1,6 +1,6 @@
 # PointCalc
 
-> PointCalc is a tournament toolkit for BGMI, PUBG Mobile and Free Fire organizers. Upload lobby and result screenshots, the app reads placements and kills, then generates the points table, warhead, top fraggers (MVP), slot list, team poster and certificates. Teams can sign up for a tournament from one shared link, and the organizer approves them in the app. Available on iOS and Android with 150K+ downloads. PointCalc Studio is the companion design app: designers and org admins build their own themes from their own artwork and publish them as a link that imports into PointCalc in one tap.
+> PointCalc is a tournament toolkit for BGMI, PUBG Mobile and Free Fire organizers. Upload lobby and result screenshots, the app reads placements and kills, then generates the points table, warhead, top fraggers (MVP), slot list, team poster and certificates. Teams can sign up for a tournament from one shared link, and the organizer approves them in the app. Available on iOS and Android with 180K+ downloads. PointCalc Studio is the companion design app: designers and org admins build their own themes from their own artwork and publish them as a link that imports into PointCalc in one tap.
 
 ## About
 

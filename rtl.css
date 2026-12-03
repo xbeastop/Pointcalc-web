@@ -11,7 +11,9 @@ html[dir="rtl"] {
   --display: "Cairo", "Tajawal", system-ui, sans-serif;
   --sans:    "Cairo", "Tajawal", system-ui, sans-serif;
   --mono:    "Cairo", "Tajawal", ui-monospace, monospace;
+  --poster:  "Cairo", "Tajawal", system-ui, sans-serif;   /* giant words with Arabic letters (the 190+ wall) */
 }
+html[dir="rtl"] .vault-big { font-weight: 800; }
 
 /* letter-spacing destroys Arabic shaping — turn it off everywhere */
 html[dir="rtl"] body,
@@ -65,6 +67,7 @@ html[dir="rtl"] .dhero-wall { direction: ltr; }
 @media (min-width: 641px) {
   html[dir="rtl"] .dhero-veil {
     background:
+      linear-gradient(180deg, var(--bg) var(--nav-h), color-mix(in srgb, var(--bg) 0%, transparent) calc(var(--nav-h) + 96px)),
       linear-gradient(-90deg, var(--bg) 18%, color-mix(in srgb, var(--bg) 78%, transparent) 52%, color-mix(in srgb, var(--bg) 42%, transparent) 100%),
       linear-gradient(180deg, color-mix(in srgb, var(--bg) 55%, transparent), transparent 30%, transparent 62%, var(--bg) 96%);
   }

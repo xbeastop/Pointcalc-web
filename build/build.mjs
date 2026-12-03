@@ -18,7 +18,7 @@ const LOCALES = {
 };
 const SITE = 'https://pointcalc.in/';
 // bump with styles.css / rtl.css changes so browsers drop their cached copy
-const CSS_VERSION = '20261201';
+const CSS_VERSION = '20261203d';
 const common = JSON.parse(read('locales/_common.json'));
 
 const localizedPage = (sitePath) => {

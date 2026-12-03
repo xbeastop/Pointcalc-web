@@ -427,7 +427,7 @@
   {
    "en": "Get Premium",
    "ar": "احصل على Premium",
-   "tr": "<span lang=\"en\">Premium</span> Al"
+   "tr": "Abone ol"
   },
   {
    "en": "AI Powered",
@@ -462,7 +462,7 @@
   {
    "en": "Get Premium + AI",
    "ar": "احصل على Premium + AI",
-   "tr": "<span lang=\"en\">Premium + AI</span> Al"
+   "tr": "Abone ol"
   },
   {
    "en": "Free tier with core features. Pricing shown in INR; converted at checkout.",
@@ -540,7 +540,7 @@
    "tr": "O zamanlar sadece C bilen bir BCA öğrencisiydim. 14 saatlik bir Android eğitimi izledim, ertesi gün yazmaya başladım ve bir hafta içinde çalışan bir prototipim vardı. Sonra daha iyi bir fikir geldi: her organizasyon için ayrı bir şey yapmak yerine, her organizatörün kendi şekilde ayarlayabileceği tek bir uygulama yapmak."
   },
   {
-   "en": "These days I'm an Android developer at Wrench Solutions in Kochi by day, and PointCalc is still my side project — now at 150K+ downloads, with AI screenshot extraction and an iOS build.",
+   "en": "These days I'm an Android developer at Wrench Solutions in Kochi by day, and PointCalc is still my side project — now at 180K+ downloads, with AI screenshot extraction and an iOS build.",
    "ar": "هذه الأيام أعمل مطوّر أندرويد في Wrench Solutions بكوتشي نهارًا، وما زال PointCalc مشروعي الجانبي، الآن بأكثر من 150 ألف تنزيل، مع استخراج اللقطات بالذكاء الاصطناعي ونسخة iOS.",
    "tr": "Bugünlerde gündüzleri Kochi'deki Wrench Solutions'ta Android geliştiricisiyim ve PointCalc hâlâ yan projem, şimdi 150B+ indirme, yapay zekâ ile ekran okuma ve bir iOS sürümüyle."
   },
@@ -610,7 +610,7 @@
    "tr": "Bir sonraki turnuvanı<br /><span lang=\"en\">PointCalc</span> ile yönet"
   },
   {
-   "en": "Free to download on iOS and Android, with more than 150K downloads so far.",
+   "en": "Free to download on iOS and Android, with more than 180K downloads so far.",
    "ar": "مجاني للتنزيل على iOS وAndroid، وتجاوزت تنزيلاته 150 ألفًا حتى الآن.",
    "tr": "iOS ve Android'de ücretsiz. Şimdiye kadar 150 binden fazla indirildi."
   },
@@ -977,7 +977,7 @@
   {
    "en": "Get Organiser Pack",
    "ar": "احصل على حزمة المنظِّم",
-   "tr": "Organizatör Paketi Al"
+   "tr": "Abone ol"
   },
   {
    "en": "Our pick",
@@ -1037,7 +1037,7 @@
   {
    "en": "Get AI Team",
    "ar": "احصل على AI Team",
-   "tr": "<span lang=\"en\">AI Team</span> Al"
+   "tr": "Abone ol"
   },
   {
    "en": "New users get a 3-day free trial on monthly and longer plans. Prices are in INR, and the store converts them at checkout.",
@@ -1055,7 +1055,7 @@
    "tr": "PointCalc'e Eylül 2021'de başladım. Arkadaşlarımla scrim düzenleyen bir PUBG oyuncusuydum ve turnuva gününün en kötü kısmı maçlardan sonra gelirdi: saatlerce elle puan hesabı, sonra sonuç görselleri için Photoshop'ta saatler daha."
   },
   {
-   "en": "These days I'm an Android developer at Wrench Solutions in Kochi by day, and PointCalc is still my side project. It's at 150K+ downloads now, with AI screenshot extraction, an iOS build, team registration links and PointCalc Studio for the designers in the community.",
+   "en": "These days I'm an Android developer at Wrench Solutions in Kochi by day, and PointCalc is still my side project. It's at 180K+ downloads now, with AI screenshot extraction, an iOS build, team registration links and PointCalc Studio for the designers in the community.",
    "ar": "أعمل اليوم مطوّر Android في Wrench Solutions في كوتشي نهارًا، وما زال PointCalc مشروعي الجانبي. وصل الآن إلى أكثر من 150 ألف تنزيل، مع استخراج البيانات من اللقطات بالذكاء الاصطناعي، ونسخة iOS، وروابط تسجيل الفرق، و PointCalc Studio للمصمّمين في المجتمع.",
    "tr": "Bugünlerde gündüzleri Kochi'deki Wrench Solutions'ta Android geliştiricisiyim ve PointCalc hâlâ yan projem. Şu an 150B+ indirmesi var. Yapay zekâ ile ekran okuma, iOS sürümü, takım kayıt bağlantıları ve topluluktaki tasarımcılar için PointCalc Studio da var."
   },
@@ -1860,9 +1860,9 @@
    "tr": "Evet. Herhangi bir tasarımı yeniden renklendir, arka planı değiştir ve logolarını ekle. Tamamen özel bir görünüm için Studio'yu kullan ya da bize yaz."
   },
   {
-   "en": "Free on iOS and Android, with 150K+ downloads.",
-   "ar": "مجاني على iOS وAndroid، بأكثر من 150K تنزيل.",
-   "tr": "iOS ve Android'de ücretsiz, 150K+ indirme."
+   "en": "Free on iOS and Android, with 180K+ downloads.",
+   "ar": "مجاني على iOS وAndroid، بأكثر من 180K تنزيل.",
+   "tr": "iOS ve Android'de ücretsiz, 180K+ indirme."
   },
   {
    "en": "Get PointCalc",
@@ -1908,6 +1908,16 @@
    "en": "A slot flagged Missing team, tap to add team for slot 25",
    "ar": "خانة مُعلَّمة بـ Missing team، اضغط لإضافة فريق للخانة 25",
    "tr": "Missing team olarak işaretlenmiş bir slot, slot 25'e takım eklemek için dokun"
+  },
+  {
+   "en": "Free app",
+   "ar": "تطبيق مجاني",
+   "tr": "Ücretsiz uygulama"
+  },
+  {
+   "en": "3-day AI trial",
+   "ar": "تجربة 3 أيام للذكاء الاصطناعي",
+   "tr": "3 günlük yapay zekâ denemesi"
   }
  ]
 }
